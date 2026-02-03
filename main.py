@@ -361,7 +361,7 @@ class ResearchPipeline:
             
         return batch
         
-    def interact_diffusion_denoise(self, inverted_latents, meta, config, batch):
+    def interact_diffusion_denoise(self, inverted_latents, meta, config, batch, output_path):
         """Perform denoising using InteractDiffusion with progress tracking"""
         print("=== Stage 3: InteractDiffusion Denoising ===")
         
@@ -394,7 +394,7 @@ class ResearchPipeline:
         progress_sampler = ProgressTrackingSampler(
             base_sampler, 
             self.interact_diffusion_autoencoder,
-            save_dir="./output/denoising_progress",
+            save_dir=output_path.rsplit('/', 1)[0],
             save_every=10
         )
         
@@ -462,7 +462,7 @@ class ResearchPipeline:
         )
         
         # Stage 4: InteractDiffusion denoising with progress tracking
-        final_images = self.interact_diffusion_denoise(inverted_latents, meta, config, batch)
+        final_images = self.interact_diffusion_denoise(inverted_latents, meta, config, batch, output_path)
         self.print_memory_usage("After denoising")
         
         # Save result

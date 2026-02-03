@@ -9,6 +9,9 @@ test/
 checkpoints/
 ImageEditing/
 
+output/latents/
+move-act/latents_forward
+
 # Created by https://www.toptal.com/developers/gitignore/api/python,visualstudiocode
 # Edit at https://www.toptal.com/developers/gitignore?templates=python,visualstudiocode
 

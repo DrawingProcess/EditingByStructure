@@ -1,11 +1,11 @@
-# RelationEditing
+# EditingByStructure
 
 ## Environment Setting
 
 ### Setup
 You can build the environment as follow: 
 ```
-git clone --recursive https://github.com/DrawingProcess/RelationEditing
+git clone --recursive https://github.com/DrawingProcess/EditingByStructure
 
 conda env create -f environment.yaml
 conda activate ldm

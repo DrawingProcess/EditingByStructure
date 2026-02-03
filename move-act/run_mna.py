@@ -51,7 +51,7 @@ def run_on_prompt(model: MnAPipeline,
     # decode and save image
     recon_image = model.decode_latents(edit_latent)
     image = transforms.ToPILImage()(recon_image[0])
-    image.save('./edit.png')
+    # image.save('./edit.png')
 
     return image
 
