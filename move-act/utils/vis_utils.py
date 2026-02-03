@@ -46,15 +46,37 @@ def show_image_relevance(image_relevance, image: Image.Image, relevnace_res=16):
         cam = cam / np.max(cam)
         return cam
 
-    image = image.resize((relevnace_res ** 2, relevnace_res ** 2))
-    image = np.array(image)
+    if image is not None:
+        image = image.resize((relevnace_res ** 2, relevnace_res ** 2))
+        image = np.array(image)
+    else:
+        # Create a default image if none provided
+        image = np.ones((relevnace_res ** 2, relevnace_res ** 2, 3)) * 0.5
 
-    image_relevance = image_relevance.reshape(1, 1, image_relevance.shape[-1], image_relevance.shape[-1])
+    # Handle different shapes of image_relevance
+    if image_relevance.dim() == 1:
+        # If 1D, assume it's already flattened - reshape to square
+        side_len = int(np.sqrt(image_relevance.shape[0]))
+        image_relevance = image_relevance.reshape(side_len, side_len)
+    elif image_relevance.dim() == 3:
+        # If 3D, take the mean across the last dimension
+        image_relevance = image_relevance.mean(dim=-1)
+    
+    # Ensure we have a 2D tensor
+    if image_relevance.dim() != 2:
+        print(f"Warning: unexpected attention map shape: {image_relevance.shape}")
+        return np.zeros((relevnace_res ** 2, relevnace_res ** 2, 3), dtype=np.uint8)
+    
+    # Reshape for interpolation
+    h, w = image_relevance.shape
+    image_relevance = image_relevance.reshape(1, 1, h, w)
+    
     image_relevance = image_relevance.cuda() # because float16 precision interpolation is not supported on cpu
     image_relevance = torch.nn.functional.interpolate(image_relevance, size=relevnace_res ** 2, mode='bilinear')
     image_relevance = image_relevance.cpu() # send it back to cpu
     image_relevance = (image_relevance - image_relevance.min()) / (image_relevance.max() - image_relevance.min())
     image_relevance = image_relevance.reshape(relevnace_res ** 2, relevnace_res ** 2)
+    
     image = (image - image.min()) / (image.max() - image.min())
     vis = show_cam_on_image(image, image_relevance)
     vis = np.uint8(255 * vis)

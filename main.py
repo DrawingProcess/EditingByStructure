@@ -18,6 +18,7 @@ from pathlib import Path
 import sys
 import os
 import gc
+import matplotlib.pyplot as plt
 
 # Add necessary paths
 sys.path.append('./move-act')
@@ -215,9 +216,14 @@ class ResearchPipeline:
             'edit_prompt': edit_prompt
         }
         
-    def ddim_inversion(self, image, prompt, num_inference_steps=50):
+    def ddim_inversion(self, image, prompt, output_path, num_inference_steps=50):
         """Perform DDIM inversion using Move-Act pipeline"""
         print("=== Stage 1: DDIM Inversion ===")
+        
+        # Set up output directory for attention maps
+        base_output_dir = os.path.dirname(output_path)
+        attention_output_dir = os.path.join(base_output_dir, "attention_maps")
+        os.makedirs(attention_output_dir, exist_ok=True)
         
         # Convert PIL Image to tensor format expected by Move-Act
         if isinstance(image, Image.Image):
@@ -248,7 +254,7 @@ class ResearchPipeline:
                 # Additional attributes required by ddim_inversion
                 self.scale_range = (1.0, 0.5)  # From move-act config
                 self.update_steps = steps
-                self.inv_token_idx = 4  # Default token index for inversion
+                self.inv_token_idx = [2]  # Default token index for inversion (as list)
                 self.transfer_step = max(1, steps - 15)  # Reasonable default
                 self.scale_factor = 150
                 self.dilate_kernel_size = 15
@@ -268,6 +274,24 @@ class ResearchPipeline:
         
         # Perform DDIM inversion
         inverted_latents = self.move_act_model.ddim_inversion(cond_inv[1].unsqueeze(0), latent, config)
+        
+
+        inv_output_path = os.path.join(attention_output_dir, "inv_s_imgs_grid_5x10.png")
+        opt_output_path = os.path.join(attention_output_dir, "opt_s_imgs_grid_5x10.png")
+        
+        self.inv_s_imgs = []
+        self.opt_s_imgs = []
+        if hasattr(self.move_act_model, 'inv_s_imgs'):
+            self.inv_s_imgs = self.move_act_model.inv_s_imgs.copy()
+            print(f"Collected {len(self.inv_s_imgs)} inversion attention images")
+        if hasattr(self.move_act_model, 'opt_s_imgs'):
+            self.opt_s_imgs = self.move_act_model.opt_s_imgs.copy()
+            print(f"Collected {len(self.opt_s_imgs)} optimization attention images")
+        else: 
+            print("⚠️ No attention images collected from Move-Act model")
+
+        self.save_attention_grid(self.inv_s_imgs, inv_output_path, title="Inversion Attention Maps (inv_s_imgs)")
+        self.save_attention_grid(self.opt_s_imgs, opt_output_path, title="Optimization Attention Maps (opt_s_imgs)")
         
         print(f"✅ DDIM inversion completed. Latent shape: {inverted_latents.shape}")
         
@@ -436,16 +460,27 @@ class ResearchPipeline:
         
         # Load and preprocess data
         data_dict = self.load_data(json_path, img_path)
-        
+
         # Stage 1: Load Move-Act model and perform DDIM Inversion
         print("\n=== Loading Move-Act Model ===")
         if self.move_act_model is None:
             self.load_move_act_model()
         self.print_memory_usage("After Move-Act loading")
         
+        # Store original image for attention visualization
+        if hasattr(self.move_act_model, 'orig_img'):
+            delattr(self.move_act_model, 'orig_img')
+        self.move_act_model.orig_img = data_dict['processed_image']
+
+        # Add idx_single method to the pipeline
+        def idx_single(token_idx_list):
+            return token_idx_list[0] if isinstance(token_idx_list, list) and token_idx_list else token_idx_list
+        self.move_act_model.idx_single = idx_single
+
         inverted_latents = self.ddim_inversion(
             data_dict['processed_image'], 
-            data_dict['original_prompt']
+            data_dict['original_prompt'], 
+            output_path=output_path
         )
         self.print_memory_usage("After Move-Act cleanup")
         
@@ -478,6 +513,71 @@ class ResearchPipeline:
             print(f"✅ Result saved to {final_output_path}")
             
         return result_image
+    
+    def save_attention_grid(self, attention_images, output_path, grid_size=(5, 10), title="Attention Maps"):
+        """Save attention images in a 5x10 grid format"""
+        if not attention_images:
+            print(f"⚠️ No attention images to save for {title}")
+            return
+            
+        # Create output directory
+        os.makedirs(os.path.dirname(output_path), exist_ok=True)
+        
+        rows, cols = grid_size
+        total_slots = rows * cols
+        
+        # If we have more images than slots, take the first N images
+        images_to_show = attention_images[:total_slots]
+        
+        # Create figure
+        fig, axes = plt.subplots(rows, cols, figsize=(cols*2, rows*2))
+        fig.suptitle(title, fontsize=16)
+        
+        # Flatten axes for easier indexing
+        if rows == 1:
+            axes = [axes]
+        elif cols == 1:
+            axes = axes.reshape(-1)
+        else:
+            axes = axes.flatten()
+        
+        for i in range(total_slots):
+            ax = axes[i]
+            
+            if i < len(images_to_show):
+                # Convert image to displayable format
+                img = images_to_show[i]
+                
+                # Handle different image formats
+                if isinstance(img, torch.Tensor):
+                    if img.dim() == 4:  # Batch dimension
+                        img = img[0]
+                    if img.dim() == 3 and img.shape[0] in [1, 3]:  # CHW format
+                        img = img.permute(1, 2, 0)
+                    img = img.cpu().detach().numpy()
+                
+                if isinstance(img, np.ndarray):
+                    if img.dtype != np.uint8:
+                        img = (img * 255).astype(np.uint8) if img.max() <= 1.0 else img.astype(np.uint8)
+                    ax.imshow(img)
+                    ax.set_title(f"Step {i+1}", fontsize=8)
+                else:
+                    # If it's already a PIL Image or other format
+                    ax.imshow(img)
+                    ax.set_title(f"Step {i+1}", fontsize=8)
+            else:
+                # Empty slot
+                ax.axis('off')
+                
+            ax.set_xticks([])
+            ax.set_yticks([])
+        
+        plt.tight_layout()
+        plt.savefig(output_path, dpi=150, bbox_inches='tight')
+        plt.close()
+        
+        print(f"✅ Saved {len(images_to_show)} attention images in {grid_size[0]}x{grid_size[1]} grid to {output_path}")
+    
 
 
 def main():

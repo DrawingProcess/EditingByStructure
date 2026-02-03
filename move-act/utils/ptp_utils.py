@@ -67,13 +67,46 @@ class AttentionStore:
         self.merge_attn_map = None
 
     def merge_attention(self):
-        smoothing = GaussianSmoothing(channels=1, kernel_size=3, sigma=0.5, dim=2).cuda()
+        if not self.attention_maps:
+            return
+            
         resize = transforms.Resize([64, 64])
 
+        # Stack and mean the attention maps
         self.merge_attn_map = (torch.mean(torch.stack(self.attention_maps), dim=0))
-        self.merge_attn_map = resize(self.merge_attn_map.unsqueeze(0)).squeeze(0)    
-        input = F.pad(self.merge_attn_map.unsqueeze(0).unsqueeze(0), (1, 1, 1, 1), mode='reflect')
-        self.merge_attn_map = smoothing(input).squeeze(0).squeeze(0)
+        
+        # Handle multi-dimensional attention maps
+        if self.merge_attn_map.dim() == 3:
+            # If we have multiple channels (h, w, channels), average over channels
+            if self.merge_attn_map.shape[-1] > 1:
+                self.merge_attn_map = self.merge_attn_map.mean(dim=-1)
+        
+        # Resize to 64x64
+        self.merge_attn_map = resize(self.merge_attn_map.unsqueeze(0)).squeeze(0)
+        
+        # Apply Gaussian smoothing with correct number of channels
+        num_channels = 1 if self.merge_attn_map.dim() == 2 else self.merge_attn_map.shape[0]
+        smoothing = GaussianSmoothing(channels=num_channels, kernel_size=3, sigma=0.5, dim=2).cuda()
+        
+        # Ensure tensor has correct shape for smoothing
+        input_tensor = self.merge_attn_map
+        if input_tensor.dim() == 2:  # Add channel and batch dimensions
+            input_tensor = input_tensor.unsqueeze(0).unsqueeze(0)
+        elif input_tensor.dim() == 3:  # Add batch dimension  
+            input_tensor = input_tensor.unsqueeze(0)
+            
+        # Use constant padding as fallback
+        try:
+            input_padded = F.pad(input_tensor, (1, 1, 1, 1), mode='reflect')
+        except:
+            input_padded = F.pad(input_tensor, (1, 1, 1, 1), mode='constant', value=0)
+            
+        smoothed = smoothing(input_padded)
+        
+        # Remove batch and channel dimensions to get back to 2D
+        self.merge_attn_map = smoothed.squeeze()
+        if self.merge_attn_map.dim() > 2:
+            self.merge_attn_map = self.merge_attn_map.mean(dim=0)
 
     def reset(self):
         self.attention_maps = []

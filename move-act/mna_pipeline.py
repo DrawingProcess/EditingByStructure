@@ -16,6 +16,9 @@ from utils.ptp_utils import register_time, load_source_latents_t
 from utils.dift_sd import SDFeaturizer
 from utils.ptp_utils import register_cross_attention_control_efficient
 
+from utils.ptp_utils import text_under_image, view_images
+from utils.vis_utils import show_image_relevance
+
 
 logger = logging.get_logger(__name__)
 
@@ -207,6 +210,14 @@ class MnAPipeline(StableDiffusionPipeline):
     
     @torch.no_grad()
     def encode_imgs(self, imgs):
+        if torch.is_tensor(imgs):
+            # Remove batch dim, move to cpu, convert to numpy [H, W, C]
+            temp_img = imgs.squeeze(0).cpu().permute(1, 2, 0).numpy()
+            temp_img = (temp_img * 255).astype(np.uint8)
+            self.orig_img = Image.fromarray(temp_img)
+        else:
+            self.orig_img = imgs
+    
         with torch.autocast(device_type='cuda', dtype=torch.float32):
             imgs = 2 * imgs - 1
             posterior = self.vae.encode(imgs).latent_dist
@@ -243,16 +254,147 @@ class MnAPipeline(StableDiffusionPipeline):
 
         return latents
 
+    # 시각화 저장
+    def build_cross_attention_image(self, prompt: str,
+                                    attention_map,
+                                    tokenizer,
+                                    token_idx,
+                                    orig_image=None,
+                                    caption=None,
+                                    bbox=None):
+
+
+        # 시각화 이미지를 메모리에서 생성해서 반환
+        tokens = tokenizer.encode(prompt)
+        decoder = tokenizer.decode
+
+        if caption is None:
+            caption = decoder(int(tokens[token_idx]))
+
+        image = show_image_relevance(attention_map, None)
+        image = image.astype(np.uint8)
+        image = np.array(Image.fromarray(image).resize((256, 256)))
+
+        # bbox는 원본 해상도 기준 좌표이므로 시각화 크기에 맞게 스케일링해서 표시
+        if bbox is not None and isinstance(bbox, (list, tuple)) and len(bbox) == 4:
+            if orig_image is not None:
+                src_w, src_h = orig_image.size
+            else:
+                src_w = src_h = 512
+            dst_h, dst_w = image.shape[:2]
+            scale_x = dst_w / src_w
+            scale_y = dst_h / src_h
+            x1, y1, x2, y2 = bbox
+            x1 = int(round(x1 * scale_x))
+            y1 = int(round(y1 * scale_y))
+            x2 = int(round(x2 * scale_x))
+            y2 = int(round(y2 * scale_y))
+            x1 = max(0, min(x1, dst_w - 1))
+            y1 = max(0, min(y1, dst_h - 1))
+            x2 = max(0, min(x2, dst_w - 1))
+            y2 = max(0, min(y2, dst_h - 1))
+            cv2.rectangle(image, (x1, y1), (x2, y2), (0, 255, 0), 2)
+        image = text_under_image(image, caption)
+
+        result = view_images(np.stack([image], axis=0))
+        return result
+
+    @staticmethod
+    def _select_attn_map(attn_map, token_indices):
+        if attn_map is None or token_indices is None:
+            return None
+        
+        # Handle both integer and list inputs
+        if isinstance(token_indices, int):
+            token_indices = [token_indices]
+        elif not token_indices:
+            return None
+            
+        max_idx = attn_map.shape[0]
+        valid = [idx for idx in token_indices if 0 <= idx < max_idx]
+        if not valid:
+            return None
+        return attn_map[valid].mean(dim=0)
+    
+    def save_attention_grid(self, attention_images, output_path, grid_size=(5, 10), title="Attention Maps"):
+        """Save attention images in a 5x10 grid format"""
+        if not attention_images:
+            print(f"⚠️ No attention images to save for {title}")
+            return
+            
+        # Create output directory
+        os.makedirs(os.path.dirname(output_path), exist_ok=True)
+        
+        rows, cols = grid_size
+        total_slots = rows * cols
+        
+        # If we have more images than slots, take the first N images
+        images_to_show = attention_images[:total_slots]
+        
+        # Create figure
+        fig, axes = plt.subplots(rows, cols, figsize=(cols*2, rows*2))
+        fig.suptitle(title, fontsize=16)
+        
+        # Flatten axes for easier indexing
+        if rows == 1:
+            axes = [axes]
+        elif cols == 1:
+            axes = axes.reshape(-1)
+        else:
+            axes = axes.flatten()
+        
+        for i in range(total_slots):
+            ax = axes[i]
+            
+            if i < len(images_to_show):
+                # Convert image to displayable format
+                img = images_to_show[i]
+                
+                # Handle different image formats
+                if isinstance(img, torch.Tensor):
+                    if img.dim() == 4:  # Batch dimension
+                        img = img[0]
+                    if img.dim() == 3 and img.shape[0] in [1, 3]:  # CHW format
+                        img = img.permute(1, 2, 0)
+                    img = img.cpu().detach().numpy()
+                
+                if isinstance(img, np.ndarray):
+                    if img.dtype != np.uint8:
+                        img = (img * 255).astype(np.uint8) if img.max() <= 1.0 else img.astype(np.uint8)
+                    ax.imshow(img)
+                    ax.set_title(f"Step {i+1}", fontsize=8)
+                else:
+                    # If it's already a PIL Image or other format
+                    ax.imshow(img)
+                    ax.set_title(f"Step {i+1}", fontsize=8)
+            else:
+                # Empty slot
+                ax.axis('off')
+                
+            ax.set_xticks([])
+            ax.set_yticks([])
+        
+        plt.tight_layout()
+        plt.savefig(output_path, dpi=150, bbox_inches='tight')
+        plt.close()
+        
+        print(f"✅ Saved {len(images_to_show)} attention images in {grid_size[0]}x{grid_size[1]} grid to {output_path}")
+    
+
     @torch.no_grad()
     def ddim_inversion(self, cond, latent, config):
 
         dift = SDFeaturizer()
 
+        # prepare scale schedule: 1.0 to 0.5, 50 steps
         scale_range = np.linspace(config.scale_range[0], config.scale_range[1], config.update_steps)
 
         timesteps = reversed(self.scheduler.timesteps)
         register_cross_attention_control_efficient(dift.pipe, config.inv_token_idx)
 
+        # Store as instance attributes for external access
+        self.inv_s_imgs = []
+        self.opt_s_imgs = []
         with torch.autocast(device_type='cuda', dtype=torch.float32):
             for i, t in enumerate(tqdm(timesteps, desc="Inversion")):
                 register_time(self, t.item())
@@ -269,6 +411,36 @@ class MnAPipeline(StableDiffusionPipeline):
                 mu_prev = alpha_prod_t_prev ** 0.5
                 sigma = (1 - alpha_prod_t) ** 0.5
                 sigma_prev = (1 - alpha_prod_t_prev) ** 0.5
+
+                # controller 초기화 및 forward pass 진행
+                dift.pipe.controller.reset()
+                _ = dift.forward(
+                    latent.detach(),
+                    prompt=config.inv_prompt,
+                    t=t.item(),
+                    up_ft_indices=config.up_ft_indices,
+                    ensemble_size=config.ensemble_size,
+                )
+                dift.pipe.controller.merge_attention()
+
+                # merge된 attnetion map 가져오기
+                attn_map_step = dift.pipe.controller.merge_attn_map
+
+                # source token에 대한 attention map 선택
+                attn_s = self._select_attn_map(attn_map_step, config.inv_token_idx)
+
+                # attention map 시각화
+                if attn_s is not None and config.inv_token_idx is not None:
+                    self.inv_s_imgs.append(
+                        self.build_cross_attention_image(
+                            prompt=config.inv_prompt,
+                            attention_map=attn_s.detach(),
+                            tokenizer=self.tokenizer,
+                            token_idx=config.inv_token_idx,
+                            orig_image=self.orig_img,
+                            caption=f"S i={i} t={int(t)}",
+                        )
+                    )
 
                 if i == 0:
                     _ = dift.forward(latent,
@@ -306,12 +478,13 @@ class MnAPipeline(StableDiffusionPipeline):
                     mask_box = mask_box.reshape(-1)
 
 
-
+                # optimization stage
                 if i == config.transfer_step:
                     with torch.enable_grad():
 
                         latent = latent.clone().detach().requires_grad_(True)
 
+                        # extract latent features using DIFT
                         source_ft = dift.forward(latent,
                             prompt=config.inv_prompt,
                             t=t.item(),
@@ -319,13 +492,15 @@ class MnAPipeline(StableDiffusionPipeline):
                             ensemble_size=config.ensemble_size)
                         
                         source_ft = source_ft.reshape(source_ft.shape[0], -1)
-
+                        obj_feat = source_ft[:, mask_src].mean(dim=1, keepdim=True)
                         dift.pipe.controller.reset()
                         dift.pipe.unet.zero_grad()
 
+                        # prepare scale schedule: 1.0 to 0.5, 50 steps
                         print("updating latent code...")
                         for scale in scale_range:
-                                
+                            
+                            # extract latent features using DIFT
                             ft = dift.forward(latent,
                                 prompt=config.inv_prompt,
                                 t=t.item(),
@@ -341,7 +516,18 @@ class MnAPipeline(StableDiffusionPipeline):
 
                             dift.pipe.controller.reset()
                             dift.pipe.unet.zero_grad()
-
+                            
+                            if attn_s is not None and config.inv_token_idx is not None:
+                                self.opt_s_imgs.append(
+                                    self.build_cross_attention_image(
+                                        prompt=config.inv_prompt,
+                                        attention_map=attn_s.detach(),
+                                        tokenizer=self.tokenizer,
+                                        token_idx=config.inv_token_idx,
+                                        orig_image=self.orig_img,
+                                        caption=f"S i={i} t={int(t)}",
+                                    )
+                                )
 
                             k = (mask_box.sum() * config.P).long()
                             loss_attn = 1. - torch.mean((attn_map[mask_box]).topk(k)[0])
@@ -358,9 +544,16 @@ class MnAPipeline(StableDiffusionPipeline):
 
                             loss_bg = torch.nn.SmoothL1Loss()(ft[:, mask_bg], source_ft[:, mask_bg])
 
-
                             loss = 0.25*loss_bg + 0.25*loss_ipt + 0.5*(loss_attn+loss_zero)
 
+                            # loss_feat_move = torch.nn.MSELoss()(ft[:, mask_box], obj_feat.expand(-1, mask_box.sum()))
+            
+                            # # 가중치 재배분
+                            # loss = (0.2 * loss_bg + 
+                            #         0.2 * loss_ipt + 
+                            #         0.3 * (loss_attn + loss_zero) + 
+                            #         0.3 * loss_feat_move) # 특징 이동에 힘을 실어줌
+                            
                             # print('loss_bg: ', loss_bg)
                             # print('loss_ipt: ', loss_ipt)
                             # print('loss_attn: ', loss_attn)

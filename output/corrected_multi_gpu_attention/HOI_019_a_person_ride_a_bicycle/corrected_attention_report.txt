@@ -1,0 +1,43 @@
+CORRECTED MULTI-GPU DDIM INVERSION ATTENTION ANALYSIS
+============================================================
+
+INPUT:
+Prompt: a person ride a bicycle
+GPUs Used: 4
+
+INVERSION 0 35 ANALYSIS:
+----------------------------------------
+Total Maps: 30
+Statistics:
+  Mean: 0.015625
+  Std:  0.001741
+  Max:  0.023045
+  Min:  0.011416
+  Median: 0.015649
+Steps Processed: 0(t1) 1(t21) 2(t41) 3(t61) 4(t81) ...
+
+OPTIMIZATION 0 50 ANALYSIS:
+----------------------------------------
+Total Maps: 5
+Statistics:
+  Mean: 0.015625
+  Std:  0.001734
+  Max:  0.023045
+  Min:  0.011620
+  Median: 0.015709
+Steps Processed: 0(t500) 1(t400) 2(t300) 3(t200) 4(t100) 
+
+INVERSION 36 50 ANALYSIS:
+----------------------------------------
+Total Maps: 16
+Statistics:
+  Mean: 0.015625
+  Std:  0.002277
+  Max:  0.023244
+  Min:  0.010984
+  Median: 0.015563
+Steps Processed: 0(t701) 1(t721) 2(t741) 3(t761) 4(t781) ...
+
+SUMMARY:
+Total Attention Maps Generated: 51
+Multi-GPU Distribution Successful: Yes
