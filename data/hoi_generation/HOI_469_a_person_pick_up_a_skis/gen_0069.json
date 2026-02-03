@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0069.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 469,
+          "prompt": "a person pick up a skis"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            258,
+            6,
+            463,
+            368
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            32,
+            288,
+            505,
+            511
+          ],
+          "category_id": 60
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 69,
+    "width": 512,
+    "height": 512
+  }
+]

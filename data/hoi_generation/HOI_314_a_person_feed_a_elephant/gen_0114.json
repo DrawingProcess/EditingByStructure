@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0114.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 314,
+          "prompt": "a person feed a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            340,
+            164,
+            410,
+            361
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            11,
+            0,
+            428,
+            485
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 114,
+    "width": 512,
+    "height": 512
+  }
+]

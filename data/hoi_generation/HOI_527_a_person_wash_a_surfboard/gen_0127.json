@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0127.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 527,
+          "prompt": "a person wash a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            96,
+            167,
+            381
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            89,
+            351,
+            506,
+            399
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 127,
+    "width": 512,
+    "height": 512
+  }
+]

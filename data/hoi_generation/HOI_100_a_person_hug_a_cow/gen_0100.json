@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0100.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 100,
+          "prompt": "a person hug a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            161,
+            22,
+            503,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            1,
+            328,
+            511
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 100,
+    "width": 512,
+    "height": 512
+  }
+]

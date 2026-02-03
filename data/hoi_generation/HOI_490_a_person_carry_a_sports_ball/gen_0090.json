@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0090.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 490,
+          "prompt": "a person carry a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            2,
+            0,
+            380,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            253,
+            137,
+            451,
+            333
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 90,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0130.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 130,
+          "prompt": "a person feed a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            312,
+            75,
+            511,
+            471
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            165,
+            151,
+            274,
+            448
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 130,
+    "width": 512,
+    "height": 512
+  }
+]

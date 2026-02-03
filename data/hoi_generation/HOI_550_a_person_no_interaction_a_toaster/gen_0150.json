@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0150.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 550,
+          "prompt": "a person no interaction a toaster"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            254,
+            1,
+            511,
+            344
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            36,
+            98,
+            390,
+            452
+          ],
+          "category_id": 70
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 150,
+    "width": 512,
+    "height": 512
+  }
+]

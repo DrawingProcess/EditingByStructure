@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0123.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 523,
+          "prompt": "a person load a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            104,
+            216,
+            390
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            40,
+            307,
+            341,
+            405
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 123,
+    "width": 512,
+    "height": 512
+  }
+]

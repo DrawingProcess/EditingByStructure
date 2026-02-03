@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0187.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 187,
+          "prompt": "a person board a train"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            183,
+            154,
+            196,
+            190
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            198,
+            0,
+            511,
+            462
+          ],
+          "category_id": 74
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 187,
+    "width": 512,
+    "height": 512
+  }
+]

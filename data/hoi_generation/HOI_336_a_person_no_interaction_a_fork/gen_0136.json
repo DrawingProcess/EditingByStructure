@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0136.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 336,
+          "prompt": "a person no interaction a fork"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            302,
+            128
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            263,
+            230,
+            511,
+            349
+          ],
+          "category_id": 33
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 136,
+    "width": 512,
+    "height": 512
+  }
+]

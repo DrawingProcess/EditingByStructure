@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0035.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 435,
+          "prompt": "a person hold a remote"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            179,
+            245,
+            510,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            63,
+            58,
+            197,
+            383
+          ],
+          "category_id": 54
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 35,
+    "width": 512,
+    "height": 512
+  }
+]

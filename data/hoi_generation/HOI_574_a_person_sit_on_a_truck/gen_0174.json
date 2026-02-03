@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0174.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 574,
+          "prompt": "a person sit on a truck"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            192,
+            105,
+            321,
+            368
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            263,
+            509,
+            511
+          ],
+          "category_id": 75
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 174,
+    "width": 512,
+    "height": 512
+  }
+]

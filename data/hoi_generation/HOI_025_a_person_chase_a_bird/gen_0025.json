@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0025.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 25
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            234,
+            164,
+            353,
+            423
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            57,
+            390,
+            148,
+            438
+          ],
+          "category_id": 11
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 25,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person chase a bird"
+  }
+]

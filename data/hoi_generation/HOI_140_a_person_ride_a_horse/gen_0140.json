@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0140.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 140,
+          "prompt": "a person ride a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            137,
+            152,
+            178,
+            307
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            36,
+            208,
+            289,
+            374
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 140,
+    "width": 512,
+    "height": 512
+  }
+]

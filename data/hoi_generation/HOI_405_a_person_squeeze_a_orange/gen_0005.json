@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0005.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 405,
+          "prompt": "a person squeeze a orange"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            66,
+            112,
+            191,
+            483
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            234,
+            331,
+            295,
+            394
+          ],
+          "category_id": 47
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 5,
+    "width": 512,
+    "height": 512
+  }
+]

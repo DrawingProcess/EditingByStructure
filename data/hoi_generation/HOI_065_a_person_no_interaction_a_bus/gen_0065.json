@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0065.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 65,
+          "prompt": "a person no interaction a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            40,
+            47,
+            365,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            478,
+            481
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 65,
+    "width": 512,
+    "height": 512
+  }
+]

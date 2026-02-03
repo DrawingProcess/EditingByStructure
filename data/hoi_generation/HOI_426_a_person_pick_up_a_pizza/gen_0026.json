@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0026.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 426,
+          "prompt": "a person pick up a pizza"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            302,
+            25,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            60,
+            309,
+            425,
+            448
+          ],
+          "category_id": 51
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 26,
+    "width": 512,
+    "height": 512
+  }
+]

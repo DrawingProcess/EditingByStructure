@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0136.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 536,
+          "prompt": "a person inspect a tennis racket"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            208,
+            0,
+            510,
+            347
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            20,
+            471,
+            496
+          ],
+          "category_id": 68
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 136,
+    "width": 512,
+    "height": 512
+  }
+]

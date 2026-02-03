@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0094.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 94,
+          "prompt": "a person lie on a couch"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            47,
+            120,
+            510,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            2,
+            133,
+            511,
+            510
+          ],
+          "category_id": 25
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 94,
+    "width": 512,
+    "height": 512
+  }
+]

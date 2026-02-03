@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0103.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 503,
+          "prompt": "a person hold a stop sign"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            108,
+            23,
+            512,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            232,
+            247,
+            511,
+            490
+          ],
+          "category_id": 64
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 103,
+    "width": 512,
+    "height": 512
+  }
+]

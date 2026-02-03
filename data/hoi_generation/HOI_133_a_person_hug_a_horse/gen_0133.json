@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0133.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 133,
+          "prompt": "a person hug a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            130,
+            59,
+            367,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            77,
+            7,
+            417,
+            512
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 133,
+    "width": 512,
+    "height": 512
+  }
+]

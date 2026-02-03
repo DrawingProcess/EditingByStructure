@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0115.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 115,
+          "prompt": "a person groom a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            343,
+            43,
+            511,
+            466
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            260,
+            213,
+            449,
+            475
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 115,
+    "width": 512,
+    "height": 512
+  }
+]

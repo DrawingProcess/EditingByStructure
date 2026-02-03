@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0114.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 114,
+          "prompt": "a person feed a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            121,
+            209,
+            498
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            176,
+            275,
+            511,
+            503
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 114,
+    "width": 512,
+    "height": 512
+  }
+]

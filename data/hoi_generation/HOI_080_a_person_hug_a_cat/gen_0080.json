@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0080.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 80,
+          "prompt": "a person hug a cat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            56,
+            18,
+            510,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            151,
+            147,
+            510,
+            511
+          ],
+          "category_id": 21
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 80,
+    "width": 512,
+    "height": 512
+  }
+]

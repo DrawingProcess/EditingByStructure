@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0134.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 534,
+          "prompt": "a person carry a tennis racket"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            201,
+            108,
+            439,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            136,
+            327,
+            225,
+            371
+          ],
+          "category_id": 68
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 134,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0048.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 248,
+          "prompt": "a person carry a book"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            52,
+            81,
+            139,
+            375
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            169,
+            141,
+            247,
+            168
+          ],
+          "category_id": 13
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 48,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0002.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 202,
+          "prompt": "a person hold a apple"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            201,
+            0,
+            510,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            287,
+            290,
+            403,
+            405
+          ],
+          "category_id": 2
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 2,
+    "width": 512,
+    "height": 512
+  }
+]

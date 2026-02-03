@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0006.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 6
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            332,
+            248,
+            398,
+            343
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            107,
+            511,
+            381
+          ],
+          "category_id": 1
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 6,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person load a airplane"
+  }
+]

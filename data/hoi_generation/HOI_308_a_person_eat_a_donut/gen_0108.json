@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0108.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 308,
+          "prompt": "a person eat a donut"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            396,
+            87,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            250,
+            100,
+            429
+          ],
+          "category_id": 30
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 108,
+    "width": 512,
+    "height": 512
+  }
+]

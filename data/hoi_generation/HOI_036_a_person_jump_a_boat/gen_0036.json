@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0036.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 36,
+          "prompt": "a person jump a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            259,
+            141,
+            453,
+            362
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            164,
+            252,
+            511,
+            415
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 36,
+    "width": 512,
+    "height": 512
+  }
+]

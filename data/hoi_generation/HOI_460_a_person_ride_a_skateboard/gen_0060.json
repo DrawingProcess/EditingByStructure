@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0060.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 460,
+          "prompt": "a person ride a skateboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            182,
+            12,
+            466,
+            396
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            207,
+            344,
+            475,
+            458
+          ],
+          "category_id": 59
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 60,
+    "width": 512,
+    "height": 512
+  }
+]

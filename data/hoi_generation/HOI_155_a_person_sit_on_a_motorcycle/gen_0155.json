@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0155.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 155,
+          "prompt": "a person sit on a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            123,
+            135,
+            283,
+            392
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            5,
+            252,
+            384,
+            459
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 155,
+    "width": 512,
+    "height": 512
+  }
+]

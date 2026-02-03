@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0045.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 45,
+          "prompt": "a person wash a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            267,
+            1,
+            480,
+            358
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            201,
+            292,
+            488
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 45,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0115.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 315,
+          "prompt": "a person hold a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            293,
+            249,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            1,
+            444,
+            511
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 115,
+    "width": 512,
+    "height": 512
+  }
+]

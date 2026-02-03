@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0131.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 131,
+          "prompt": "a person groom a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            48,
+            76,
+            308,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            166,
+            22,
+            511,
+            511
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 131,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0005.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 5
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            197,
+            160,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            0,
+            510,
+            240
+          ],
+          "category_id": 1
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 5,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person inspect a airplane"
+  }
+]

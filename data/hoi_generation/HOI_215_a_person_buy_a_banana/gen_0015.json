@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0015.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 215,
+          "prompt": "a person buy a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            11,
+            141,
+            189,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            89,
+            0,
+            144,
+            151
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 15,
+    "width": 512,
+    "height": 512
+  }
+]

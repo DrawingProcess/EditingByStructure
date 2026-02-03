@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0024.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 224,
+          "prompt": "a person no interaction a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            143,
+            210,
+            252,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            279,
+            384,
+            511,
+            511
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 24,
+    "width": 512,
+    "height": 512
+  }
+]

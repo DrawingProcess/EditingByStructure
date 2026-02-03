@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0020.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 20
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            79,
+            0,
+            401,
+            299
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            120,
+            0,
+            511,
+            467
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 20,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person sit on a bicycle"
+  }
+]

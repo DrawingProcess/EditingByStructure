@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0197.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 597,
+          "prompt": "a person hold a zebra"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            204,
+            99,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            22,
+            262,
+            431
+          ],
+          "category_id": 80
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 197,
+    "width": 512,
+    "height": 512
+  }
+]

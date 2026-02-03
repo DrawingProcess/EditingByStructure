@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0129.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 529,
+          "prompt": "a person carry a teddy bear"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            451,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            42,
+            29,
+            353,
+            510
+          ],
+          "category_id": 67
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 129,
+    "width": 512,
+    "height": 512
+  }
+]

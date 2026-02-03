@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0009.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 209,
+          "prompt": "a person carry a backpack"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            190,
+            156,
+            329,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            221,
+            193,
+            302,
+            328
+          ],
+          "category_id": 3
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 9,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0115.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 515,
+          "prompt": "a person zip a suitcase"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            275,
+            0,
+            511,
+            462
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            46,
+            511,
+            493
+          ],
+          "category_id": 65
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 115,
+    "width": 512,
+    "height": 512
+  }
+]

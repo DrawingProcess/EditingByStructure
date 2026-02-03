@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0031.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 431,
+          "prompt": "a person hold a refrigerator"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            264,
+            54,
+            512,
+            453
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            2,
+            0,
+            485,
+            511
+          ],
+          "category_id": 53
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 31,
+    "width": 512,
+    "height": 512
+  }
+]

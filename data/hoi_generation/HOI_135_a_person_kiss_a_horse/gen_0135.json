@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0135.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 135,
+          "prompt": "a person kiss a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            192,
+            132,
+            489,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            9,
+            25,
+            322,
+            511
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 135,
+    "width": 512,
+    "height": 512
+  }
+]

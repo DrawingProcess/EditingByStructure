@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0160.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 160,
+          "prompt": "a person no interaction a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            216,
+            89,
+            371,
+            459
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            138,
+            124,
+            511,
+            469
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 160,
+    "width": 512,
+    "height": 512
+  }
+]

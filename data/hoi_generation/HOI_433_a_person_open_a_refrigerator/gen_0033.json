@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0033.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 433,
+          "prompt": "a person open a refrigerator"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            47,
+            332,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            6,
+            8,
+            485,
+            511
+          ],
+          "category_id": 53
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 33,
+    "width": 512,
+    "height": 512
+  }
+]

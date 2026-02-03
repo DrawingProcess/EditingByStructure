@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0146.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 346,
+          "prompt": "a person ride a giraffe"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            318,
+            16,
+            380,
+            182
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            134,
+            418,
+            511
+          ],
+          "category_id": 35
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 146,
+    "width": 512,
+    "height": 512
+  }
+]

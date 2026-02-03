@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0067.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 467,
+          "prompt": "a person inspect a skis"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            94,
+            13,
+            286,
+            432
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            106,
+            413,
+            338,
+            506
+          ],
+          "category_id": 60
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 67,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0035.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 35,
+          "prompt": "a person inspect a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            217,
+            71,
+            331,
+            323
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            61,
+            133,
+            510,
+            510
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 35,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0067.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 67,
+          "prompt": "a person direct a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            175,
+            197,
+            316,
+            414
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            235,
+            214,
+            416
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 67,
+    "width": 512,
+    "height": 512
+  }
+]

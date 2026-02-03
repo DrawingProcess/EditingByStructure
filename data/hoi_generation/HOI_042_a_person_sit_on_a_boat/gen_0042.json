@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0042.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 42,
+          "prompt": "a person sit on a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            215,
+            123,
+            331,
+            347
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            202,
+            321,
+            337,
+            368
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 42,
+    "width": 512,
+    "height": 512
+  }
+]

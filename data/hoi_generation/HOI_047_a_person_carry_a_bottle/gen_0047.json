@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0047.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 47,
+          "prompt": "a person carry a bottle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            18,
+            0,
+            354,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            84,
+            24,
+            222,
+            398
+          ],
+          "category_id": 14
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 47,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0145.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 145,
+          "prompt": "a person wash a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            170,
+            69,
+            345,
+            293
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            153,
+            142,
+            478,
+            421
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 145,
+    "width": 512,
+    "height": 512
+  }
+]

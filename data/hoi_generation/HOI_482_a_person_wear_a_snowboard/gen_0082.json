@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0082.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 482,
+          "prompt": "a person wear a snowboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            43,
+            247,
+            159,
+            446
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            412,
+            232,
+            454
+          ],
+          "category_id": 61
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 82,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0019.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 219,
+          "prompt": "a person hold a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            161,
+            235,
+            336
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            120,
+            69,
+            395,
+            432
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 19,
+    "width": 512,
+    "height": 512
+  }
+]

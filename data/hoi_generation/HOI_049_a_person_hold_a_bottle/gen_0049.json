@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0049.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 49,
+          "prompt": "a person hold a bottle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            78,
+            291,
+            332,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            236,
+            145,
+            322,
+            448
+          ],
+          "category_id": 14
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 49,
+    "width": 512,
+    "height": 512
+  }
+]

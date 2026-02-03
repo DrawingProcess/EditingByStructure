@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0022.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 22,
+          "prompt": "a person walk a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            203,
+            3,
+            385,
+            447
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            20,
+            192,
+            491,
+            489
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 22,
+    "width": 512,
+    "height": 512
+  }
+]

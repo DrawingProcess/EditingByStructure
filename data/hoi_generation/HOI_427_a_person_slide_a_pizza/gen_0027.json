@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0027.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 427,
+          "prompt": "a person slide a pizza"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            152,
+            116
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            39,
+            86,
+            464,
+            457
+          ],
+          "category_id": 51
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 27,
+    "width": 512,
+    "height": 512
+  }
+]

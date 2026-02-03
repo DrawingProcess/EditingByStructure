@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0141.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 341,
+          "prompt": "a person throw a frisbee"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            185,
+            72,
+            393,
+            443
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            136,
+            15,
+            238,
+            123
+          ],
+          "category_id": 34
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 141,
+    "width": 512,
+    "height": 512
+  }
+]

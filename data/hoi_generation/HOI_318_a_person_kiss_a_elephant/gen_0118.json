@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0118.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 318,
+          "prompt": "a person kiss a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            254,
+            179,
+            511,
+            415
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            505,
+            512
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 118,
+    "width": 512,
+    "height": 512
+  }
+]

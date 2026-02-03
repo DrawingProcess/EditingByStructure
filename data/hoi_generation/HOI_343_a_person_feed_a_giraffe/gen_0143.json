@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0143.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 343,
+          "prompt": "a person feed a giraffe"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            130,
+            185,
+            330,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            286,
+            0,
+            469,
+            511
+          ],
+          "category_id": 35
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 143,
+    "width": 512,
+    "height": 512
+  }
+]

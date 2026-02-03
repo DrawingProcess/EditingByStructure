@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0008.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 208,
+          "prompt": "a person no interaction a apple"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            335,
+            475,
+            434,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            174,
+            168,
+            409
+          ],
+          "category_id": 2
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 8,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0034.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 434,
+          "prompt": "a person no interaction a refrigerator"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            236,
+            0,
+            441,
+            416
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            72,
+            56,
+            289,
+            410
+          ],
+          "category_id": 53
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 34,
+    "width": 512,
+    "height": 512
+  }
+]

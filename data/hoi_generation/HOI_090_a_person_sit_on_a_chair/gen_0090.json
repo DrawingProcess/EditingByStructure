@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0090.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 90
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            158,
+            0,
+            511,
+            476
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            93,
+            37,
+            355,
+            483
+          ],
+          "category_id": 23
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 90,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person sit on a chair"
+  }
+]

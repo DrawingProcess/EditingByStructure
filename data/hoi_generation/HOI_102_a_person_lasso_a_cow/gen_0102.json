@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0102.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 102,
+          "prompt": "a person lasso a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            252,
+            96,
+            425,
+            466
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            95,
+            204,
+            350,
+            461
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 102,
+    "width": 512,
+    "height": 512
+  }
+]

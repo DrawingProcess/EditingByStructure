@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0028.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 428,
+          "prompt": "a person smell a pizza"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            215,
+            0,
+            349,
+            138
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            49,
+            168,
+            434,
+            391
+          ],
+          "category_id": 51
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 28,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0039.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 39,
+          "prompt": "a person ride a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            266,
+            88,
+            389,
+            308
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            61,
+            271,
+            511,
+            378
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 39,
+    "width": 512,
+    "height": 512
+  }
+]

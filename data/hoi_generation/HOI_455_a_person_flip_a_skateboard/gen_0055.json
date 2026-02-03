@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0055.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 455,
+          "prompt": "a person flip a skateboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            418,
+            386
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            69,
+            273,
+            381,
+            439
+          ],
+          "category_id": 59
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 55,
+    "width": 512,
+    "height": 512
+  }
+]

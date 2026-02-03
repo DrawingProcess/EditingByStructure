@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0170.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 370,
+          "prompt": "a person carry a kite"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            92,
+            49,
+            284,
+            508
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            390,
+            23,
+            498,
+            311
+          ],
+          "category_id": 41
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 170,
+    "width": 512,
+    "height": 512
+  }
+]

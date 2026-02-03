@@ -1,0 +1,68 @@
+[
+  {
+    "file_name": "gen_0126.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 526,
+          "prompt": "a person sit on a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            4,
+            0,
+            413,
+            301
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            253,
+            511,
+            443
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 524,
+          "prompt": "a person ride a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            245,
+            74,
+            476,
+            361
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            233,
+            329,
+            511,
+            402
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "img_id": 126,
+    "width": 512,
+    "height": 512
+  }
+]

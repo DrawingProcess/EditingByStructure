@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0072.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 272,
+          "prompt": "a person pick up a cake"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            1,
+            0,
+            416,
+            268
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            95,
+            165,
+            471,
+            457
+          ],
+          "category_id": 18
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 72,
+    "width": 512,
+    "height": 512
+  }
+]

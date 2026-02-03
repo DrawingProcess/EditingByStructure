@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0040.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 440,
+          "prompt": "a person cook a sandwich"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            127,
+            0,
+            495,
+            144
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            255,
+            114,
+            511,
+            295
+          ],
+          "category_id": 55
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 40,
+    "width": 512,
+    "height": 512
+  }
+]

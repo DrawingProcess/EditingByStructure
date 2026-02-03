@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0145.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 345,
+          "prompt": "a person pet a giraffe"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            233,
+            25,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            40,
+            331,
+            450
+          ],
+          "category_id": 35
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 145,
+    "width": 512,
+    "height": 512
+  }
+]

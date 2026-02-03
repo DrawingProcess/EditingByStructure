@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0154.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 554,
+          "prompt": "a person repair a toilet"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            90,
+            66,
+            363,
+            407
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            40,
+            57
+          ],
+          "category_id": 71
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 154,
+    "width": 512,
+    "height": 512
+  }
+]

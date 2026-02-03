@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0028.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 28,
+          "prompt": "a person pet a bird"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            216,
+            260,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            64,
+            52,
+            404,
+            331
+          ],
+          "category_id": 11
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 28,
+    "width": 512,
+    "height": 512
+  }
+]

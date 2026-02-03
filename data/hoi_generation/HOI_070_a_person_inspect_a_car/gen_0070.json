@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0070.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 70,
+          "prompt": "a person inspect a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            375,
+            98,
+            511,
+            488
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            80,
+            236,
+            470
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 70,
+    "width": 512,
+    "height": 512
+  }
+]

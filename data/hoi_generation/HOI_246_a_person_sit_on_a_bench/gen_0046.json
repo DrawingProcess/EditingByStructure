@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0046.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 246,
+          "prompt": "a person sit on a bench"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            160,
+            184,
+            292,
+            384
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            318,
+            510,
+            478
+          ],
+          "category_id": 9
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 46,
+    "width": 512,
+    "height": 512
+  }
+]

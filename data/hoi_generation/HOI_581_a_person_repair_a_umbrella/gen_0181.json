@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0181.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 581,
+          "prompt": "a person repair a umbrella"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            76,
+            192,
+            347,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            44,
+            437,
+            203
+          ],
+          "category_id": 77
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 181,
+    "width": 512,
+    "height": 512
+  }
+]

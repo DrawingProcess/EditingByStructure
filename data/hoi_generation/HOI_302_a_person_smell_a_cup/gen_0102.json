@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0102.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 302,
+          "prompt": "a person smell a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            339,
+            392,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            144,
+            297,
+            401,
+            511
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 102,
+    "width": 512,
+    "height": 512
+  }
+]

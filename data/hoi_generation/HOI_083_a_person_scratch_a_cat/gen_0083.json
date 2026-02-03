@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0083.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 83
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            162,
+            510,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            178,
+            0,
+            511,
+            450
+          ],
+          "category_id": 21
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 83,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person scratch a cat"
+  }
+]

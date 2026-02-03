@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0026.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 26,
+          "prompt": "a person feed a bird"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            212,
+            1,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            340,
+            91,
+            443
+          ],
+          "category_id": 11
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 26,
+    "width": 512,
+    "height": 512
+  }
+]

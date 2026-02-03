@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0092.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 292,
+          "prompt": "a person hold a clock"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            373,
+            157,
+            492,
+            281
+          ],
+          "category_id": 24
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 92,
+    "width": 512,
+    "height": 512
+  }
+]

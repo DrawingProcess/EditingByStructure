@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0014.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 214,
+          "prompt": "a person no interaction a backpack"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            245,
+            1,
+            511,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            94,
+            0,
+            452,
+            493
+          ],
+          "category_id": 3
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 14,
+    "width": 512,
+    "height": 512
+  }
+]

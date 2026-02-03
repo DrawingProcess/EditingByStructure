@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0077.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 477,
+          "prompt": "a person grind a snowboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            170,
+            95,
+            351,
+            342
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            126,
+            261,
+            464,
+            427
+          ],
+          "category_id": 61
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 77,
+    "width": 512,
+    "height": 512
+  }
+]

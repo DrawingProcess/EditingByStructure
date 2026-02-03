@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0108.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 508,
+          "prompt": "a person drag a suitcase"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            364,
+            0,
+            460,
+            49
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            347,
+            34,
+            468,
+            322
+          ],
+          "category_id": 65
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 108,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0122.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 522,
+          "prompt": "a person lie on a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            266,
+            190,
+            377,
+            350
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            183,
+            197,
+            451,
+            389
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 122,
+    "width": 512,
+    "height": 512
+  }
+]

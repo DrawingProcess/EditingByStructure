@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0184.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 184,
+          "prompt": "a person walk a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            363,
+            167,
+            455,
+            428
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            30,
+            288,
+            303,
+            463
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 184,
+    "width": 512,
+    "height": 512
+  }
+]

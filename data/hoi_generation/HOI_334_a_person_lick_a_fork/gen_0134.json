@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0134.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 334,
+          "prompt": "a person lick a fork"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            377,
+            0,
+            511,
+            326
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            173,
+            133,
+            392,
+            317
+          ],
+          "category_id": 33
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 134,
+    "width": 512,
+    "height": 512
+  }
+]

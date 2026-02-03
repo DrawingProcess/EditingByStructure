@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0149.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 549,
+          "prompt": "a person repair a toaster"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            29,
+            0,
+            511,
+            387
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            151,
+            347,
+            430
+          ],
+          "category_id": 70
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 149,
+    "width": 512,
+    "height": 512
+  }
+]

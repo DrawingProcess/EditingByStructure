@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0079.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 279,
+          "prompt": "a person peel a carrot"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            385,
+            278,
+            511,
+            467
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            176,
+            110,
+            498,
+            390
+          ],
+          "category_id": 20
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 79,
+    "width": 512,
+    "height": 512
+  }
+]

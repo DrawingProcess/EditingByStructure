@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0033.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 33,
+          "prompt": "a person drive a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            204,
+            186,
+            250,
+            249
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            31,
+            196,
+            460,
+            339
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 33,
+    "width": 512,
+    "height": 512
+  }
+]

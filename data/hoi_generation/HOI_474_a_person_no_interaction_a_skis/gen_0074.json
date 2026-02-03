@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0074.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 474,
+          "prompt": "a person no interaction a skis"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            19,
+            375,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            352,
+            27,
+            396,
+            348
+          ],
+          "category_id": 60
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 74,
+    "width": 512,
+    "height": 512
+  }
+]

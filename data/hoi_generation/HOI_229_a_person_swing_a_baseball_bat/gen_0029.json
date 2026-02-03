@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0029.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 229,
+          "prompt": "a person swing a baseball bat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            12,
+            59,
+            369,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            91,
+            110,
+            158
+          ],
+          "category_id": 5
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 29,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0037.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 37,
+          "prompt": "a person launch a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            180,
+            138,
+            264,
+            293
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            12,
+            269,
+            511,
+            328
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 37,
+    "width": 512,
+    "height": 512
+  }
+]

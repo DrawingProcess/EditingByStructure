@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0187.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 387,
+          "prompt": "a person repair a laptop"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            284,
+            387,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            40,
+            34,
+            427,
+            400
+          ],
+          "category_id": 43
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 187,
+    "width": 512,
+    "height": 512
+  }
+]

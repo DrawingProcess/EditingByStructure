@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0185.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 385,
+          "prompt": "a person open a laptop"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            241,
+            243,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            109,
+            297,
+            412
+          ],
+          "category_id": 43
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 185,
+    "width": 512,
+    "height": 512
+  }
+]

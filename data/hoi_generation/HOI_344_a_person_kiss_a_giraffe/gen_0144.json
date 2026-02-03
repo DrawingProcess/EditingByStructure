@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0144.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 344,
+          "prompt": "a person kiss a giraffe"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            187,
+            111,
+            421,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            196,
+            5,
+            511,
+            510
+          ],
+          "category_id": 35
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 144,
+    "width": 512,
+    "height": 512
+  }
+]

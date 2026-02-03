@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0193.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 593,
+          "prompt": "a person lick a wine glass"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            58,
+            511,
+            509
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            0,
+            380,
+            374
+          ],
+          "category_id": 79
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 193,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0105.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 105,
+          "prompt": "a person ride a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            147,
+            19,
+            259,
+            144
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            120,
+            107,
+            511,
+            407
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 105,
+    "width": 512,
+    "height": 512
+  }
+]

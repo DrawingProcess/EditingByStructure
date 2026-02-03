@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0096.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 496,
+          "prompt": "a person kick a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            58,
+            36,
+            452,
+            470
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            38,
+            372,
+            99,
+            433
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 96,
+    "width": 512,
+    "height": 512
+  }
+]

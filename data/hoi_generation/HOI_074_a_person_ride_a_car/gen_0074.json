@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0074.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 74,
+          "prompt": "a person ride a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            409,
+            124,
+            467,
+            244
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            131,
+            184,
+            470,
+            452
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 74,
+    "width": 512,
+    "height": 512
+  }
+]

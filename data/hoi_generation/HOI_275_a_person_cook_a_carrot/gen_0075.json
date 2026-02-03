@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0075.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 275,
+          "prompt": "a person cook a carrot"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            9,
+            0,
+            471,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            397,
+            195,
+            511,
+            281
+          ],
+          "category_id": 20
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 75,
+    "width": 512,
+    "height": 512
+  }
+]

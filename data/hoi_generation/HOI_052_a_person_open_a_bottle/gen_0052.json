@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0052.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 52
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            311,
+            359,
+            482
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            230,
+            131,
+            335,
+            465
+          ],
+          "category_id": 14
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 52,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person open a bottle"
+  }
+]

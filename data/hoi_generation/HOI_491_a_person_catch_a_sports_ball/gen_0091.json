@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0091.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 491,
+          "prompt": "a person catch a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            114,
+            0,
+            355,
+            216
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            142,
+            19,
+            311,
+            196
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 91,
+    "width": 512,
+    "height": 512
+  }
+]

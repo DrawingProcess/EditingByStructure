@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0063.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 63,
+          "prompt": "a person wash a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            360,
+            220,
+            389,
+            260
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            115,
+            486,
+            390
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 63,
+    "width": 512,
+    "height": 512
+  }
+]

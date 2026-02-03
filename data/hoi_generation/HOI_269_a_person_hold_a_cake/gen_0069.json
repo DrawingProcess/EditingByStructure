@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0069.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 269,
+          "prompt": "a person hold a cake"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            2,
+            0,
+            433,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            75,
+            0,
+            303,
+            257
+          ],
+          "category_id": 18
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 69,
+    "width": 512,
+    "height": 512
+  }
+]

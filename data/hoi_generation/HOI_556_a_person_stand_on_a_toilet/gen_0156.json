@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0156.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 556,
+          "prompt": "a person stand on a toilet"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            156,
+            0,
+            402,
+            419
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            66,
+            83,
+            187,
+            223
+          ],
+          "category_id": 71
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 156,
+    "width": 512,
+    "height": 512
+  }
+]

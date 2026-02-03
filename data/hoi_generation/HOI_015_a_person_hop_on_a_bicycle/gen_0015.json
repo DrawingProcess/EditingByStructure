@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0015.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 15,
+          "prompt": "a person hop on a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            116,
+            0,
+            420,
+            235
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            82,
+            0,
+            511,
+            468
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 15,
+    "width": 512,
+    "height": 512
+  }
+]

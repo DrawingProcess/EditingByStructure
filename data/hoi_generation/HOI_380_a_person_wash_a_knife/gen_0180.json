@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0180.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 380,
+          "prompt": "a person wash a knife"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            164,
+            0,
+            511,
+            240
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            11,
+            151,
+            468,
+            345
+          ],
+          "category_id": 42
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 180,
+    "width": 512,
+    "height": 512
+  }
+]

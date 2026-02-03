@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0020.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 220,
+          "prompt": "a person inspect a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            227,
+            0,
+            511,
+            377
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            1,
+            510,
+            511
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 20,
+    "width": 512,
+    "height": 512
+  }
+]

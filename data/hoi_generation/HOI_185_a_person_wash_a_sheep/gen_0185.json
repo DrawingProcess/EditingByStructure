@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0185.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 185,
+          "prompt": "a person wash a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            343,
+            0,
+            493,
+            395
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            257,
+            185,
+            494
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 185,
+    "width": 512,
+    "height": 512
+  }
+]

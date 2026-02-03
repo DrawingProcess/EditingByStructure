@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0151.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 151,
+          "prompt": "a person park a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            277,
+            0,
+            507,
+            171
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            288,
+            0,
+            511,
+            486
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 151,
+    "width": 512,
+    "height": 512
+  }
+]

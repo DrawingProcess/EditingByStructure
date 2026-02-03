@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0197.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 197,
+          "prompt": "a person watch a tv"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            39,
+            311,
+            284,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            10,
+            122,
+            406,
+            384
+          ],
+          "category_id": 76
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 197,
+    "width": 512,
+    "height": 512
+  }
+]

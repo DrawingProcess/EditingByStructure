@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0177.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 577,
+          "prompt": "a person carry a umbrella"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            171,
+            226,
+            252,
+            417
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            116,
+            103,
+            309,
+            232
+          ],
+          "category_id": 77
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 177,
+    "width": 512,
+    "height": 512
+  }
+]

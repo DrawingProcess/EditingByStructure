@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0054.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 54,
+          "prompt": "a person no interaction a bottle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            299,
+            153,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            277,
+            117,
+            509,
+            511
+          ],
+          "category_id": 14
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 54,
+    "width": 512,
+    "height": 512
+  }
+]

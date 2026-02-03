@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0194.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 394,
+          "prompt": "a person control a mouse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            168,
+            155,
+            511,
+            486
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            138,
+            346,
+            341,
+            487
+          ],
+          "category_id": 46
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 194,
+    "width": 512,
+    "height": 512
+  }
+]

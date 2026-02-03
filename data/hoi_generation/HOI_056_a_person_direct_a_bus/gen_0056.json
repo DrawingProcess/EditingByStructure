@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0056.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 56,
+          "prompt": "a person direct a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            184,
+            286,
+            249,
+            383
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            1,
+            182,
+            509
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 56,
+    "width": 512,
+    "height": 512
+  }
+]

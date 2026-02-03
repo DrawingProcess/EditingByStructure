@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0064.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 464,
+          "prompt": "a person adjust a skis"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            332,
+            108,
+            501,
+            455
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            312,
+            424,
+            511,
+            464
+          ],
+          "category_id": 60
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 64,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0192.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 592,
+          "prompt": "a person toast a wine glass"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            352,
+            142,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            157,
+            147,
+            491
+          ],
+          "category_id": 79
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 192,
+    "width": 512,
+    "height": 512
+  }
+]

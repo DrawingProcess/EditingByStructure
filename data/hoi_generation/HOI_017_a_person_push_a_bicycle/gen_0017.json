@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0017.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 17,
+          "prompt": "a person push a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            107,
+            37,
+            329,
+            383
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            171,
+            327,
+            491
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 17,
+    "width": 512,
+    "height": 512
+  }
+]

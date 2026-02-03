@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0040.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 240,
+          "prompt": "a person clean a bed"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            39,
+            72,
+            177,
+            382
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            124,
+            151,
+            414,
+            358
+          ],
+          "category_id": 8
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 40,
+    "width": 512,
+    "height": 512
+  }
+]

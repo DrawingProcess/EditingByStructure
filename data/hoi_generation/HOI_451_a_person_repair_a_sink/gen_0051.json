@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0051.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 451,
+          "prompt": "a person repair a sink"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            259,
+            1,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            66,
+            511,
+            490
+          ],
+          "category_id": 58
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 51,
+    "width": 512,
+    "height": 512
+  }
+]

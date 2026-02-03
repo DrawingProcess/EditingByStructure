@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0051.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 251,
+          "prompt": "a person read a book"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            261,
+            166,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            278,
+            380,
+            450,
+            483
+          ],
+          "category_id": 13
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 51,
+    "width": 512,
+    "height": 512
+  }
+]

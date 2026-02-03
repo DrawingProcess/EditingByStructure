@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0004.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 204,
+          "prompt": "a person peel a apple"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            36,
+            0,
+            422,
+            236
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            269,
+            245,
+            424,
+            405
+          ],
+          "category_id": 2
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 4,
+    "width": 512,
+    "height": 512
+  }
+]

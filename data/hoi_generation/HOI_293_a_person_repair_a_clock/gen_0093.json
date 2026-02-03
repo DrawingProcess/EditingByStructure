@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0093.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 293,
+          "prompt": "a person repair a clock"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            101,
+            0,
+            508,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            58,
+            330,
+            418
+          ],
+          "category_id": 24
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 93,
+    "width": 512,
+    "height": 512
+  }
+]

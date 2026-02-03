@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0087.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 87,
+          "prompt": "a person carry a chair"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            107,
+            164,
+            240,
+            456
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            108,
+            163,
+            241,
+            450
+          ],
+          "category_id": 23
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 87,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0132.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 532,
+          "prompt": "a person kiss a teddy bear"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            172,
+            0,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            15,
+            30,
+            356,
+            511
+          ],
+          "category_id": 67
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 132,
+    "width": 512,
+    "height": 512
+  }
+]

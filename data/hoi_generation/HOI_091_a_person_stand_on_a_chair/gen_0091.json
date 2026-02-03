@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0091.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 91,
+          "prompt": "a person stand on a chair"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            217,
+            0,
+            447,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            42,
+            127,
+            285,
+            511
+          ],
+          "category_id": 23
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 91,
+    "width": 512,
+    "height": 512
+  }
+]

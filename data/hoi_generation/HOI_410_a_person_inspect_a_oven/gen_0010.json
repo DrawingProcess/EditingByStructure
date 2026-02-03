@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0010.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 410,
+          "prompt": "a person inspect a oven"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            267,
+            412,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            0,
+            505,
+            508
+          ],
+          "category_id": 48
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 10,
+    "width": 512,
+    "height": 512
+  }
+]

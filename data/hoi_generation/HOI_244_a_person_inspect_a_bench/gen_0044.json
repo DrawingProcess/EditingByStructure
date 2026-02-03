@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0044.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 244,
+          "prompt": "a person inspect a bench"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            117,
+            169,
+            300,
+            499
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            221,
+            512,
+            510
+          ],
+          "category_id": 9
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 44,
+    "width": 512,
+    "height": 512
+  }
+]

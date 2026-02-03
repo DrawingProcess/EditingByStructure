@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0109.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 509,
+          "prompt": "a person hold a suitcase"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            68,
+            0,
+            508,
+            358
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            113,
+            1,
+            511,
+            466
+          ],
+          "category_id": 65
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 109,
+    "width": 512,
+    "height": 512
+  }
+]

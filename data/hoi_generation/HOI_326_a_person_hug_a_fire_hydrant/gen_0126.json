@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0126.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 326,
+          "prompt": "a person hug a fire hydrant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            301,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            245,
+            37,
+            511,
+            511
+          ],
+          "category_id": 32
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 126,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0072.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 472,
+          "prompt": "a person stand on a skis"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            91,
+            84,
+            278,
+            449
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            114,
+            426,
+            327,
+            457
+          ],
+          "category_id": 60
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 72,
+    "width": 512,
+    "height": 512
+  }
+]

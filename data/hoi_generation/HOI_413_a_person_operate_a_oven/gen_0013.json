@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0013.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 413,
+          "prompt": "a person operate a oven"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            304,
+            58,
+            506,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            5,
+            23,
+            510,
+            507
+          ],
+          "category_id": 48
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 13,
+    "width": 512,
+    "height": 512
+  }
+]

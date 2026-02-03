@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0028.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 228,
+          "prompt": "a person sign a baseball bat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            342,
+            0,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            227,
+            1,
+            466,
+            456
+          ],
+          "category_id": 5
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 28,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0014.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 14,
+          "prompt": "a person jump a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            6,
+            38,
+            166,
+            349
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            254,
+            100,
+            397
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 14,
+    "width": 512,
+    "height": 512
+  }
+]

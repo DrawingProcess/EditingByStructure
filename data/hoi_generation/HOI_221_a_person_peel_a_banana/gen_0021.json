@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0021.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 221,
+          "prompt": "a person peel a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            511,
+            345
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            292,
+            387,
+            512,
+            490
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 21,
+    "width": 512,
+    "height": 512
+  }
+]

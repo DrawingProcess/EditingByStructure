@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0059.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 59,
+          "prompt": "a person inspect a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            349,
+            124,
+            512,
+            470
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            298,
+            384
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 59,
+    "width": 512,
+    "height": 512
+  }
+]

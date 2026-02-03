@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0093.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 493,
+          "prompt": "a person hit a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            255,
+            0,
+            511,
+            407
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            274,
+            160,
+            428,
+            310
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 93,
+    "width": 512,
+    "height": 512
+  }
+]

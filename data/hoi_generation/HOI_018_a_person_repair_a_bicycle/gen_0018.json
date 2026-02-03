@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0018.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 18,
+          "prompt": "a person repair a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            252,
+            0,
+            412,
+            442
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            43,
+            146,
+            511,
+            492
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 18,
+    "width": 512,
+    "height": 512
+  }
+]

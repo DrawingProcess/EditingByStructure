@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0198.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 198,
+          "prompt": "a person no interaction a tv"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            291,
+            144,
+            431
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            194,
+            253,
+            466
+          ],
+          "category_id": 76
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 198,
+    "width": 512,
+    "height": 512
+  }
+]

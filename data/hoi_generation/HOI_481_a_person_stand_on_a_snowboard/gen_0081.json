@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0081.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 481,
+          "prompt": "a person stand on a snowboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            374,
+            358,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            158,
+            216,
+            269,
+            511
+          ],
+          "category_id": 61
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 81,
+    "width": 512,
+    "height": 512
+  }
+]

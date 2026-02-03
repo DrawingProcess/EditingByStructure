@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0143.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 143,
+          "prompt": "a person train a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            233,
+            69,
+            357,
+            412
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            81,
+            285,
+            419
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 143,
+    "width": 512,
+    "height": 512
+  }
+]

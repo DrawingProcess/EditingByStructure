@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0157.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 157,
+          "prompt": "a person turn a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            110,
+            32,
+            329,
+            335
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            40,
+            500,
+            466
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 157,
+    "width": 512,
+    "height": 512
+  }
+]

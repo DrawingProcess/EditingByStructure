@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0180.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 180,
+          "prompt": "a person kiss a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            70,
+            48,
+            318,
+            421
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            197,
+            194,
+            511,
+            511
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 180,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0046.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 46,
+          "prompt": "a person no interaction a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            281,
+            263,
+            334,
+            328
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            11,
+            295,
+            511,
+            384
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 46,
+    "width": 512,
+    "height": 512
+  }
+]

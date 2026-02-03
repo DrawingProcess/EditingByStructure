@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0029.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 29,
+          "prompt": "a person release a bird"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            22,
+            315,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            248,
+            250,
+            340,
+            319
+          ],
+          "category_id": 11
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 29,
+    "width": 512,
+    "height": 512
+  }
+]

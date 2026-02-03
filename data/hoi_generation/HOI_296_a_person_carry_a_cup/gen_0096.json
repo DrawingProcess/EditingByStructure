@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0096.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 296,
+          "prompt": "a person carry a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            129,
+            1,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            70,
+            151,
+            268,
+            422
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 96,
+    "width": 512,
+    "height": 512
+  }
+]

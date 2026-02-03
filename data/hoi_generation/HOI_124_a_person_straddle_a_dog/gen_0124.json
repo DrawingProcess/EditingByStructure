@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0124.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 124,
+          "prompt": "a person straddle a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            30,
+            0,
+            353,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            192,
+            183,
+            438,
+            511
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 124,
+    "width": 512,
+    "height": 512
+  }
+]

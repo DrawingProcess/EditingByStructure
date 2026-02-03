@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0036.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 236,
+          "prompt": "a person feed a bear"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            44,
+            57,
+            199,
+            412
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            265,
+            38,
+            511,
+            511
+          ],
+          "category_id": 7
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 36,
+    "width": 512,
+    "height": 512
+  }
+]

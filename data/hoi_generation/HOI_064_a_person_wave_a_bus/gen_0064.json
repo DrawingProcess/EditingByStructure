@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0064.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 64,
+          "prompt": "a person wave a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            229,
+            5,
+            257
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            144,
+            116,
+            511,
+            392
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 64,
+    "width": 512,
+    "height": 512
+  }
+]

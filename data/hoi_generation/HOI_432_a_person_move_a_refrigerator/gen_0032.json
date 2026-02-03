@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0032.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 432,
+          "prompt": "a person move a refrigerator"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            362,
+            0,
+            507,
+            409
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            3,
+            0,
+            341,
+            511
+          ],
+          "category_id": 53
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 32,
+    "width": 512,
+    "height": 512
+  }
+]

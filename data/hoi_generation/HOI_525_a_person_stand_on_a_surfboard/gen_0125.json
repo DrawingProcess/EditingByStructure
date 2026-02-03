@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0125.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 525,
+          "prompt": "a person stand on a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            101,
+            181,
+            176,
+            399
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            116,
+            92,
+            170,
+            319
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 125,
+    "width": 512,
+    "height": 512
+  }
+]

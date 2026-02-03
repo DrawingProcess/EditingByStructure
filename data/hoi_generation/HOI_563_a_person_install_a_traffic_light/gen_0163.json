@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0163.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 563,
+          "prompt": "a person install a traffic light"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            376,
+            497,
+            423,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            125,
+            47,
+            262,
+            510
+          ],
+          "category_id": 73
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 163,
+    "width": 512,
+    "height": 512
+  }
+]

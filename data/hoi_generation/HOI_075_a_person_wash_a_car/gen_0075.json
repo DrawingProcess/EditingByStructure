@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0075.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 75,
+          "prompt": "a person wash a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            11,
+            32,
+            245,
+            435
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            198,
+            92,
+            511,
+            417
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 75,
+    "width": 512,
+    "height": 512
+  }
+]

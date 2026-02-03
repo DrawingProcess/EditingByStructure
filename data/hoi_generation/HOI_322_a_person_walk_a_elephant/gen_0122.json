@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0122.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 322,
+          "prompt": "a person walk a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            460,
+            296,
+            511,
+            503
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            134,
+            11,
+            511,
+            511
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 122,
+    "width": 512,
+    "height": 512
+  }
+]

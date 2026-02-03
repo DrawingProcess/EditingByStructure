@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0158.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 158,
+          "prompt": "a person walk a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            36,
+            225,
+            144,
+            396
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            58,
+            334,
+            123,
+            441
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 158,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0072.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 72,
+          "prompt": "a person load a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            407,
+            131,
+            499,
+            441
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            11,
+            441,
+            452
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 72,
+    "width": 512,
+    "height": 512
+  }
+]

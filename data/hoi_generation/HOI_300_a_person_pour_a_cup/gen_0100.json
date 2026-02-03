@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0100.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 300,
+          "prompt": "a person pour a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            171,
+            0,
+            511,
+            458
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            165,
+            311,
+            295,
+            479
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 100,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0166.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 566,
+          "prompt": "a person stop at a traffic light"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            44,
+            160,
+            168,
+            497
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            21,
+            167,
+            43,
+            210
+          ],
+          "category_id": 73
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 166,
+    "width": 512,
+    "height": 512
+  }
+]

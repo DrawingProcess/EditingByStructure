@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0097.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 297,
+          "prompt": "a person drink with a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            67,
+            93,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            123,
+            197,
+            334,
+            341
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 97,
+    "width": 512,
+    "height": 512
+  }
+]

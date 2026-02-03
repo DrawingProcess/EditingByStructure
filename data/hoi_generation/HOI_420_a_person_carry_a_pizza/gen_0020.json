@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0020.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 420,
+          "prompt": "a person carry a pizza"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            228,
+            0,
+            410,
+            161
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            156,
+            115,
+            386,
+            323
+          ],
+          "category_id": 51
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 20,
+    "width": 512,
+    "height": 512
+  }
+]

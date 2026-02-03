@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0073.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 73,
+          "prompt": "a person park a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            2,
+            123,
+            53,
+            220
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            136,
+            348,
+            392
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 73,
+    "width": 512,
+    "height": 512
+  }
+]

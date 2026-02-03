@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0174.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 374,
+          "prompt": "a person launch a kite"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            105,
+            185,
+            170,
+            376
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            289,
+            0,
+            479,
+            288
+          ],
+          "category_id": 41
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 174,
+    "width": 512,
+    "height": 512
+  }
+]

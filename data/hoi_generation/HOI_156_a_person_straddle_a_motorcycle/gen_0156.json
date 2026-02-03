@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0156.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 156,
+          "prompt": "a person straddle a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            214,
+            47,
+            499,
+            410
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            198,
+            251,
+            460,
+            493
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 156,
+    "width": 512,
+    "height": 512
+  }
+]

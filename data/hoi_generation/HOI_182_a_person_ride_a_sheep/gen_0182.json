@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0182.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 182,
+          "prompt": "a person ride a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            175,
+            35,
+            360,
+            433
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            115,
+            146,
+            504,
+            484
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 182,
+    "width": 512,
+    "height": 512
+  }
+]

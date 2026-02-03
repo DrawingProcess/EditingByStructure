@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0007.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 7
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            268,
+            132,
+            329,
+            299
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            0,
+            510,
+            347
+          ],
+          "category_id": 1
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 7,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person ride a airplane"
+  }
+]

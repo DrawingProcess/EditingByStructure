@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0117.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 117,
+          "prompt": "a person hose a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            312,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            246,
+            143,
+            511,
+            511
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 117,
+    "width": 512,
+    "height": 512
+  }
+]

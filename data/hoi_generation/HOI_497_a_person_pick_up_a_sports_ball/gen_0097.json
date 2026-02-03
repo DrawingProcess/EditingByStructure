@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0097.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 497,
+          "prompt": "a person pick up a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            335,
+            0,
+            497,
+            403
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            465,
+            343,
+            511,
+            444
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 97,
+    "width": 512,
+    "height": 512
+  }
+]

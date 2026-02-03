@@ -1,0 +1,66 @@
+[
+  {
+    "file_name": "gen_0019.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 19,
+          "prompt": "a person ride a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            108,
+            197,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            223,
+            347,
+            511
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 18,
+          "prompt": "a person repair a bicycle"
+        }],
+      "annotations": [
+        {
+          "bbox": [
+            347,
+            223,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            223,
+            347,
+            511
+          ],
+          "category_id": 10
+        }]
+    },
+    "img_id": 19,
+    "width": 512,
+    "height": 512
+  }
+]

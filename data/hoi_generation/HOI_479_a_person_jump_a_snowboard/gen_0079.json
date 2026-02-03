@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0079.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 479,
+          "prompt": "a person jump a snowboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            127,
+            126,
+            496,
+            428
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            107,
+            326,
+            215,
+            465
+          ],
+          "category_id": 61
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 79,
+    "width": 512,
+    "height": 512
+  }
+]

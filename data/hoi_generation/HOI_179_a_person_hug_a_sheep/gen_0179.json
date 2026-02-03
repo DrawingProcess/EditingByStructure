@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0179.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 179,
+          "prompt": "a person hug a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            30,
+            287,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            107,
+            101,
+            510,
+            511
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 179,
+    "width": 512,
+    "height": 512
+  }
+]

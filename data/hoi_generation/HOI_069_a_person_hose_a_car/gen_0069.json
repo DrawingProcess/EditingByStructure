@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0069.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 69,
+          "prompt": "a person hose a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            229,
+            375
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            1,
+            511,
+            413
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 69,
+    "width": 512,
+    "height": 512
+  }
+]

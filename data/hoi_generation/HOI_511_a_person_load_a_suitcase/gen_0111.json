@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0111.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 511,
+          "prompt": "a person load a suitcase"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            88,
+            208
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            122,
+            130,
+            422
+          ],
+          "category_id": 65
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 111,
+    "width": 512,
+    "height": 512
+  }
+]

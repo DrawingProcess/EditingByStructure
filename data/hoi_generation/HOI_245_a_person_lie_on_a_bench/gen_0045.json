@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0045.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 245,
+          "prompt": "a person lie on a bench"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            45,
+            177,
+            511,
+            376
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            46,
+            167,
+            512,
+            433
+          ],
+          "category_id": 9
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 45,
+    "width": 512,
+    "height": 512
+  }
+]

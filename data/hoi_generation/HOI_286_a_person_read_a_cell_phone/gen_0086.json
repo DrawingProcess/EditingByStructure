@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0086.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 286,
+          "prompt": "a person read a cell phone"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            153,
+            214,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            235,
+            447,
+            322,
+            504
+          ],
+          "category_id": 22
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 86,
+    "width": 512,
+    "height": 512
+  }
+]

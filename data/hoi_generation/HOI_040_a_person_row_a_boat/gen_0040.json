@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0040.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 40,
+          "prompt": "a person row a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            291,
+            147,
+            462,
+            335
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            3,
+            255,
+            511,
+            403
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 40,
+    "width": 512,
+    "height": 512
+  }
+]

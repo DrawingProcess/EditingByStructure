@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0138.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 338,
+          "prompt": "a person catch a frisbee"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            165,
+            189,
+            329,
+            437
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            38,
+            64,
+            178,
+            155
+          ],
+          "category_id": 34
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 138,
+    "width": 512,
+    "height": 512
+  }
+]

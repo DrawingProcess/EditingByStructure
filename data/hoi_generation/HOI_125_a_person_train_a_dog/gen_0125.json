@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0125.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 125,
+          "prompt": "a person train a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            360,
+            0,
+            511,
+            466
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            274,
+            18,
+            509,
+            469
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 125,
+    "width": 512,
+    "height": 512
+  }
+]

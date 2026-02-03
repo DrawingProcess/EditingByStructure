@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0138.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 138,
+          "prompt": "a person pet a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            345,
+            0,
+            511,
+            486
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            208,
+            94,
+            419,
+            465
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 138,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0118.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 518,
+          "prompt": "a person drag a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            173,
+            162,
+            511,
+            400
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            296,
+            244,
+            511,
+            485
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 118,
+    "width": 512,
+    "height": 512
+  }
+]

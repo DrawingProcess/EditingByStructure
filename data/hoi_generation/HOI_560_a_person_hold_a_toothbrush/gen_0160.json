@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0160.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 560,
+          "prompt": "a person hold a toothbrush"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            44,
+            0,
+            511,
+            347
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            144,
+            22,
+            511,
+            340
+          ],
+          "category_id": 72
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 160,
+    "width": 512,
+    "height": 512
+  }
+]

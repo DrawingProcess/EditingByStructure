@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0023.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 23,
+          "prompt": "a person wash a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            358,
+            139,
+            491,
+            361
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            285,
+            172,
+            511,
+            404
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 23,
+    "width": 512,
+    "height": 512
+  }
+]

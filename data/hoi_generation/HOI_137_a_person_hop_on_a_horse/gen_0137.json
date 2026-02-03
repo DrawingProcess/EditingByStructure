@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0137.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 137,
+          "prompt": "a person hop on a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            211,
+            0,
+            326,
+            229
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            111,
+            0,
+            426,
+            386
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 137,
+    "width": 512,
+    "height": 512
+  }
+]

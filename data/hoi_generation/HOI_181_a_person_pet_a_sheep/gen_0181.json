@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0181.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 181,
+          "prompt": "a person pet a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            298,
+            109,
+            511,
+            483
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            131,
+            113,
+            328,
+            456
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 181,
+    "width": 512,
+    "height": 512
+  }
+]

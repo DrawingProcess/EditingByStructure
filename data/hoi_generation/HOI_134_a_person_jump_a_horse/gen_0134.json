@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0134.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 134,
+          "prompt": "a person jump a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            0,
+            276,
+            222
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            47,
+            45,
+            309,
+            385
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 134,
+    "width": 512,
+    "height": 512
+  }
+]

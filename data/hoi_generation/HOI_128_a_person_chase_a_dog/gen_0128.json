@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0128.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 128,
+          "prompt": "a person chase a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            209,
+            86,
+            286,
+            290
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            309,
+            240,
+            368,
+            355
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 128,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0099.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 99,
+          "prompt": "a person hold a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            7,
+            314,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            118,
+            174,
+            495,
+            511
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 99,
+    "width": 512,
+    "height": 512
+  }
+]

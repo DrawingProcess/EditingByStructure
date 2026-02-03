@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0164.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 364,
+          "prompt": "a person carry a keyboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            99,
+            214,
+            392
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            57,
+            511,
+            473
+          ],
+          "category_id": 40
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 164,
+    "width": 512,
+    "height": 512
+  }
+]

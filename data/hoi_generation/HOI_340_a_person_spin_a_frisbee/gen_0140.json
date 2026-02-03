@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0140.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 340,
+          "prompt": "a person spin a frisbee"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            28,
+            507,
+            484
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            181,
+            31,
+            512,
+            239
+          ],
+          "category_id": 34
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 140,
+    "width": 512,
+    "height": 512
+  }
+]

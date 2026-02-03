@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0013.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 13,
+          "prompt": "a person inspect a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            123,
+            92,
+            262,
+            454
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            309,
+            176,
+            511,
+            413
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 13,
+    "width": 512,
+    "height": 512
+  }
+]

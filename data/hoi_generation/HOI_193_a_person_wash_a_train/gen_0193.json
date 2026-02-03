@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0193.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 193,
+          "prompt": "a person wash a train"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            464,
+            150,
+            511,
+            444
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            0,
+            511,
+            502
+          ],
+          "category_id": 74
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 193,
+    "width": 512,
+    "height": 512
+  }
+]

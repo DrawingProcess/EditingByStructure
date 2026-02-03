@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0107.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 307,
+          "prompt": "a person carry a donut"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            27,
+            0,
+            191,
+            136
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            330,
+            135,
+            511,
+            365
+          ],
+          "category_id": 30
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 107,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0055.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 255,
+          "prompt": "a person wash a bowl"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            13,
+            0,
+            508,
+            489
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            116,
+            119,
+            472,
+            425
+          ],
+          "category_id": 15
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 55,
+    "width": 512,
+    "height": 512
+  }
+]

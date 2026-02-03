@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0003.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 203,
+          "prompt": "a person inspect a apple"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            5,
+            28,
+            348,
+            492
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            277,
+            241,
+            331,
+            305
+          ],
+          "category_id": 2
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 3,
+    "width": 512,
+    "height": 512
+  }
+]

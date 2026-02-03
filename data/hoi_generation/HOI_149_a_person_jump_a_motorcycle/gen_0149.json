@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0149.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 149,
+          "prompt": "a person jump a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            214,
+            10,
+            511,
+            220
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            148,
+            153,
+            433
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 149,
+    "width": 512,
+    "height": 512
+  }
+]

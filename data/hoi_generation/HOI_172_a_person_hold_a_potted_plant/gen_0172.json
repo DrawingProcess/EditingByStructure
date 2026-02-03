@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0172.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 172,
+          "prompt": "a person hold a potted plant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            28,
+            5,
+            512,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            45,
+            39,
+            433,
+            435
+          ],
+          "category_id": 52
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 172,
+    "width": 512,
+    "height": 512
+  }
+]

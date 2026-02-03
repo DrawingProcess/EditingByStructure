@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0147.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 147,
+          "prompt": "a person hold a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            105,
+            0,
+            383,
+            413
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            2,
+            86,
+            511,
+            471
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 147,
+    "width": 512,
+    "height": 512
+  }
+]

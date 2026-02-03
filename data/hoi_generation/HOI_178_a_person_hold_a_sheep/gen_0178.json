@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0178.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 178,
+          "prompt": "a person hold a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            138,
+            29,
+            510,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            197,
+            406,
+            511
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 178,
+    "width": 512,
+    "height": 512
+  }
+]

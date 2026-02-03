@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0120.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 320,
+          "prompt": "a person pet a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            378,
+            180,
+            467,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            21,
+            393,
+            510
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 120,
+    "width": 512,
+    "height": 512
+  }
+]

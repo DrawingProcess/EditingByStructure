@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0047.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 447,
+          "prompt": "a person hold a scissors"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            109,
+            270,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            46,
+            45,
+            452,
+            372
+          ],
+          "category_id": 56
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 47,
+    "width": 512,
+    "height": 512
+  }
+]

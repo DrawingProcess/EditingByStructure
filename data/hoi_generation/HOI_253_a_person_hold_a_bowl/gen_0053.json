@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0053.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 253,
+          "prompt": "a person hold a bowl"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            1,
+            256,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            9,
+            210,
+            190,
+            314
+          ],
+          "category_id": 15
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 53,
+    "width": 512,
+    "height": 512
+  }
+]

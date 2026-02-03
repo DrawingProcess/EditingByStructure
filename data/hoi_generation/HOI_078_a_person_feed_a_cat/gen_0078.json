@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0078.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 78,
+          "prompt": "a person feed a cat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            77,
+            0,
+            510,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            43,
+            133,
+            366
+          ],
+          "category_id": 21
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 78,
+    "width": 512,
+    "height": 512
+  }
+]

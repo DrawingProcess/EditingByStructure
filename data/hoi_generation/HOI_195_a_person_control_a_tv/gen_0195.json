@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0195.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 195,
+          "prompt": "a person control a tv"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            4,
+            8,
+            510,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            69,
+            61,
+            511,
+            344
+          ],
+          "category_id": 76
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 195,
+    "width": 512,
+    "height": 512
+  }
+]

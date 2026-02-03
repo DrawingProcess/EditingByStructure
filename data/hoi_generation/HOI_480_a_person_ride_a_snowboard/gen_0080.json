@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0080.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 480,
+          "prompt": "a person ride a snowboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            378,
+            243,
+            511,
+            439
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            424,
+            421,
+            511,
+            446
+          ],
+          "category_id": 61
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 80,
+    "width": 512,
+    "height": 512
+  }
+]

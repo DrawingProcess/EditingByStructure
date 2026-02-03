@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0043.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 43,
+          "prompt": "a person stand on a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            116,
+            148,
+            328,
+            437
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            59,
+            414,
+            419,
+            511
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 43,
+    "width": 512,
+    "height": 512
+  }
+]

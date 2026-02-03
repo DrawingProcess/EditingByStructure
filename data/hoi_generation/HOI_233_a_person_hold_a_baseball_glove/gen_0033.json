@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0033.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 233,
+          "prompt": "a person hold a baseball glove"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            190,
+            495,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            32,
+            511,
+            511
+          ],
+          "category_id": 6
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 33,
+    "width": 512,
+    "height": 512
+  }
+]

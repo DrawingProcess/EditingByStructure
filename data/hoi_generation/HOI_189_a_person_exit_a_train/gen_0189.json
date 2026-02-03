@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0189.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 189,
+          "prompt": "a person exit a train"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            189,
+            62,
+            272,
+            310
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            1,
+            510,
+            325
+          ],
+          "category_id": 74
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 189,
+    "width": 512,
+    "height": 512
+  }
+]

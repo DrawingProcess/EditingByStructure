@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0191.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 591,
+          "prompt": "a person sip a wine glass"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            1,
+            3,
+            510,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            324,
+            417
+          ],
+          "category_id": 79
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 191,
+    "width": 512,
+    "height": 512
+  }
+]

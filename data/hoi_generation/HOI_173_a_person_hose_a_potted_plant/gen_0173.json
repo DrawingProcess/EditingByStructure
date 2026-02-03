@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0173.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 173,
+          "prompt": "a person hose a potted plant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            296,
+            1,
+            511,
+            435
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            115,
+            131,
+            362,
+            511
+          ],
+          "category_id": 52
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 173,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0038.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 38,
+          "prompt": "a person repair a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            201,
+            153,
+            284,
+            295
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            26,
+            213,
+            292,
+            417
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 38,
+    "width": 512,
+    "height": 512
+  }
+]

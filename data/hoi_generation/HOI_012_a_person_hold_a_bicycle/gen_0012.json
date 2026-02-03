@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0012.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 12
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            119,
+            0,
+            418,
+            389
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            67,
+            511,
+            477
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 12,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person hold a bicycle"
+  }
+]

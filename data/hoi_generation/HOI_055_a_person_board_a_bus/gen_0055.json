@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0055.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 55,
+          "prompt": "a person board a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            263,
+            205,
+            387,
+            508
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            511,
+            460
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 55,
+    "width": 512,
+    "height": 512
+  }
+]

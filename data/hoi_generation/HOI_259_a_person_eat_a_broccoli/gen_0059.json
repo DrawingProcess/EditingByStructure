@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0059.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 259,
+          "prompt": "a person eat a broccoli"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            284,
+            478,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            22,
+            45,
+            445,
+            511
+          ],
+          "category_id": 16
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 59,
+    "width": 512,
+    "height": 512
+  }
+]

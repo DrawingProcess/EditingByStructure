@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0066.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 466,
+          "prompt": "a person hold a skis"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            153,
+            0,
+            490,
+            379
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            152,
+            237,
+            511,
+            504
+          ],
+          "category_id": 60
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 66,
+    "width": 512,
+    "height": 512
+  }
+]

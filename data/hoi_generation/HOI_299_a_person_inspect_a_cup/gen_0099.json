@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0099.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 299,
+          "prompt": "a person inspect a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            1,
+            0,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            302,
+            87,
+            437
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 99,
+    "width": 512,
+    "height": 512
+  }
+]

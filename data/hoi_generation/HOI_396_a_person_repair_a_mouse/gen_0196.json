@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0196.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 396,
+          "prompt": "a person repair a mouse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            274,
+            472,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            176,
+            17,
+            421,
+            300
+          ],
+          "category_id": 46
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 196,
+    "width": 512,
+    "height": 512
+  }
+]

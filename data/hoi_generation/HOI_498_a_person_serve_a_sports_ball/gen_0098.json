@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0098.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 498,
+          "prompt": "a person serve a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            48,
+            106,
+            324,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            23,
+            353,
+            130,
+            473
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 98,
+    "width": 512,
+    "height": 512
+  }
+]

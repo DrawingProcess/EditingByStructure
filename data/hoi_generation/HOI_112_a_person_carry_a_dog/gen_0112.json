@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0112.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 112,
+          "prompt": "a person carry a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            155,
+            26,
+            436,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            100,
+            207,
+            313,
+            459
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 112,
+    "width": 512,
+    "height": 512
+  }
+]

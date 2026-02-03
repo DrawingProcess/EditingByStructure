@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0064.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 264,
+          "prompt": "a person no interaction a broccoli"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            47,
+            270,
+            198,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            56,
+            206,
+            501
+          ],
+          "category_id": 16
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 64,
+    "width": 512,
+    "height": 512
+  }
+]

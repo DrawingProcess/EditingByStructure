@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0196.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 196,
+          "prompt": "a person repair a tv"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            509,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            24,
+            53,
+            416,
+            317
+          ],
+          "category_id": 76
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 196,
+    "width": 512,
+    "height": 512
+  }
+]

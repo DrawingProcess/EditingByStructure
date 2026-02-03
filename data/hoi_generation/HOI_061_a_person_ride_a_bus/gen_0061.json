@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0061.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 61,
+          "prompt": "a person ride a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            265,
+            252,
+            347,
+            424
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            211,
+            511,
+            415
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 61,
+    "width": 512,
+    "height": 512
+  }
+]

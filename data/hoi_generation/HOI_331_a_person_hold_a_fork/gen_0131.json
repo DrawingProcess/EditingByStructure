@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0131.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 331,
+          "prompt": "a person hold a fork"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            128,
+            38,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            58,
+            108,
+            387,
+            269
+          ],
+          "category_id": 33
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 131,
+    "width": 512,
+    "height": 512
+  }
+]

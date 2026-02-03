@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0181.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 381,
+          "prompt": "a person wield a knife"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            307,
+            42,
+            511,
+            261
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            237,
+            139,
+            512,
+            226
+          ],
+          "category_id": 42
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 181,
+    "width": 512,
+    "height": 512
+  }
+]

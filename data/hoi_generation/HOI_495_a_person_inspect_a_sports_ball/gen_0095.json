@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0095.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 495,
+          "prompt": "a person inspect a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            58,
+            0,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            259,
+            231,
+            512,
+            503
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 95,
+    "width": 512,
+    "height": 512
+  }
+]

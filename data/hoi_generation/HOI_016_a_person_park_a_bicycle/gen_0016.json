@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0016.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 16
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            229,
+            0,
+            466,
+            436
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            511,
+            431
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 16,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person park a bicycle"
+  }
+]

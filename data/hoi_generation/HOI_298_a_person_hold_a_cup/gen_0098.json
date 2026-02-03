@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0098.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 298,
+          "prompt": "a person hold a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            34,
+            197,
+            284,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            125,
+            56,
+            294,
+            280
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 98,
+    "width": 512,
+    "height": 512
+  }
+]

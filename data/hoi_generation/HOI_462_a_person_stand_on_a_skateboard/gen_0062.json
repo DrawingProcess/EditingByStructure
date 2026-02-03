@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0062.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 462,
+          "prompt": "a person stand on a skateboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            137,
+            362
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            316,
+            154,
+            439
+          ],
+          "category_id": 59
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 62,
+    "width": 512,
+    "height": 512
+  }
+]

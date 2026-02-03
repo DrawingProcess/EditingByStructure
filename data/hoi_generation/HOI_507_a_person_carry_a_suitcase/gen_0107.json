@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0107.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 507,
+          "prompt": "a person carry a suitcase"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            189,
+            58,
+            353,
+            487
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            140,
+            188,
+            240,
+            433
+          ],
+          "category_id": 65
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 107,
+    "width": 512,
+    "height": 512
+  }
+]

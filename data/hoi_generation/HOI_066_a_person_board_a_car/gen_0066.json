@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0066.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 66,
+          "prompt": "a person board a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            207,
+            130,
+            346,
+            400
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            197,
+            255,
+            477,
+            482
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 66,
+    "width": 512,
+    "height": 512
+  }
+]

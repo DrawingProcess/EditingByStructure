@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0097.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 97,
+          "prompt": "a person feed a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            239,
+            42,
+            511,
+            501
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            80,
+            338,
+            470
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 97,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0159.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 159,
+          "prompt": "a person wash a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            117,
+            97,
+            434
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            203,
+            221,
+            403
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 159,
+    "width": 512,
+    "height": 512
+  }
+]

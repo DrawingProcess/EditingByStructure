@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0190.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 390,
+          "prompt": "a person clean a microwave"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            1,
+            49,
+            375,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            90,
+            138,
+            510,
+            409
+          ],
+          "category_id": 44
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 190,
+    "width": 512,
+    "height": 512
+  }
+]

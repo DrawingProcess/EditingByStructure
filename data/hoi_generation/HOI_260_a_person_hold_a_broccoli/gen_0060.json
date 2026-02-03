@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0060.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 260,
+          "prompt": "a person hold a broccoli"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            15,
+            268,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            36,
+            0,
+            511,
+            510
+          ],
+          "category_id": 16
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 60,
+    "width": 512,
+    "height": 512
+  }
+]

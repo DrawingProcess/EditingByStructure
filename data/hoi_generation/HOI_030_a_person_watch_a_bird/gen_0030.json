@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0030.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 30,
+          "prompt": "a person watch a bird"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            294,
+            182,
+            467,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            459,
+            133,
+            510,
+            172
+          ],
+          "category_id": 11
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 30,
+    "width": 512,
+    "height": 512
+  }
+]

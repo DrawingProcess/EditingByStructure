@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0127.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 127,
+          "prompt": "a person wash a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            167,
+            0,
+            423,
+            401
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            148,
+            288,
+            292,
+            425
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 127,
+    "width": 512,
+    "height": 512
+  }
+]

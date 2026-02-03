@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0068.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 68,
+          "prompt": "a person drive a car"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            126,
+            140,
+            153,
+            165
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            187,
+            122,
+            511,
+            503
+          ],
+          "category_id": 19
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 68,
+    "width": 512,
+    "height": 512
+  }
+]

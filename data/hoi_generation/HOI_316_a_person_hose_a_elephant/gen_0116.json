@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0116.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 316,
+          "prompt": "a person hose a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            31,
+            223,
+            225,
+            489
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            174,
+            1,
+            511,
+            486
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 116,
+    "width": 512,
+    "height": 512
+  }
+]

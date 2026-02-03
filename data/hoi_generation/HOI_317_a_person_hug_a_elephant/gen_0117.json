@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0117.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 317,
+          "prompt": "a person hug a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            147,
+            149,
+            317,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            46,
+            29,
+            510,
+            511
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 117,
+    "width": 512,
+    "height": 512
+  }
+]

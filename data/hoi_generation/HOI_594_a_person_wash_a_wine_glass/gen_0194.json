@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0194.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 594,
+          "prompt": "a person wash a wine glass"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            512,
+            466
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            206,
+            77,
+            423,
+            510
+          ],
+          "category_id": 79
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 194,
+    "width": 512,
+    "height": 512
+  }
+]

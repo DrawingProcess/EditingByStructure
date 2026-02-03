@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0153.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 153,
+          "prompt": "a person race a motorcycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            62,
+            208,
+            162,
+            304
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            163,
+            210,
+            227,
+            292
+          ],
+          "category_id": 45
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 153,
+    "width": 512,
+    "height": 512
+  }
+]

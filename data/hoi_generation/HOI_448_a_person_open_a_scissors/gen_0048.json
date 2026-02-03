@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0048.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 448,
+          "prompt": "a person open a scissors"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            255,
+            190,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            475,
+            303
+          ],
+          "category_id": 56
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 48,
+    "width": 512,
+    "height": 512
+  }
+]

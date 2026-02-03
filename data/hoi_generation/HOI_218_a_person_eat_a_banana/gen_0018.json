@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0018.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 218,
+          "prompt": "a person eat a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            152,
+            0,
+            512,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            167,
+            225,
+            416,
+            360
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 18,
+    "width": 512,
+    "height": 512
+  }
+]

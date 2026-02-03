@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0114.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 514,
+          "prompt": "a person pick up a suitcase"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            256,
+            0,
+            407,
+            424
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            27,
+            117,
+            163,
+            460
+          ],
+          "category_id": 65
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 114,
+    "width": 512,
+    "height": 512
+  }
+]

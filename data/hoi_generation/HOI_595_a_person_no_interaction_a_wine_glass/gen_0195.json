@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0195.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 595,
+          "prompt": "a person no interaction a wine glass"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            387,
+            139,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            371,
+            58,
+            512,
+            261
+          ],
+          "category_id": 79
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 195,
+    "width": 512,
+    "height": 512
+  }
+]

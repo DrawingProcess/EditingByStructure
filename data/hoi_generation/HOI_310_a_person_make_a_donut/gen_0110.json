@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0110.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 310,
+          "prompt": "a person make a donut"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            22,
+            395,
+            145,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            181,
+            169,
+            435,
+            380
+          ],
+          "category_id": 30
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 110,
+    "width": 512,
+    "height": 512
+  }
+]

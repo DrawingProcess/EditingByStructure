@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0002.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 402,
+          "prompt": "a person inspect a orange"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            79,
+            108,
+            322,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            434,
+            49,
+            508,
+            110
+          ],
+          "category_id": 47
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 2,
+    "width": 512,
+    "height": 512
+  }
+]

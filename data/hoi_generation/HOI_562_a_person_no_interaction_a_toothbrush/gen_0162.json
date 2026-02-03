@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0162.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 562,
+          "prompt": "a person no interaction a toothbrush"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            78,
+            0,
+            509,
+            507
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            120,
+            242,
+            468,
+            357
+          ],
+          "category_id": 72
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 162,
+    "width": 512,
+    "height": 512
+  }
+]

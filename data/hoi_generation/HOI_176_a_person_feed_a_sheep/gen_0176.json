@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0176.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 176,
+          "prompt": "a person feed a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            296,
+            0,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            124,
+            336,
+            476
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 176,
+    "width": 512,
+    "height": 512
+  }
+]

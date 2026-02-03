@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0063.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 263,
+          "prompt": "a person wash a broccoli"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            236,
+            446,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            135,
+            108,
+            511,
+            510
+          ],
+          "category_id": 16
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 63,
+    "width": 512,
+    "height": 512
+  }
+]

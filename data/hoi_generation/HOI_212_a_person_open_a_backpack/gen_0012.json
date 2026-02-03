@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0012.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 212,
+          "prompt": "a person open a backpack"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            268,
+            61,
+            504,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            414,
+            190,
+            506,
+            354
+          ],
+          "category_id": 3
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 12,
+    "width": 512,
+    "height": 512
+  }
+]

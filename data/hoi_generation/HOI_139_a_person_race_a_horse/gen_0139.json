@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0139.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 139,
+          "prompt": "a person race a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            154,
+            25,
+            326,
+            264
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            58,
+            432,
+            492
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 139,
+    "width": 512,
+    "height": 512
+  }
+]

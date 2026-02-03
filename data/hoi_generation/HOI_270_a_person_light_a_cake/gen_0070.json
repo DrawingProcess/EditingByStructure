@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0070.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 270,
+          "prompt": "a person light a cake"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            45,
+            0,
+            509,
+            169
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            64,
+            139,
+            483,
+            288
+          ],
+          "category_id": 18
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 70,
+    "width": 512,
+    "height": 512
+  }
+]

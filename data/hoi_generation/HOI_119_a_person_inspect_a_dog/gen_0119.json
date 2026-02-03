@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0119.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 119,
+          "prompt": "a person inspect a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            118,
+            424,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            270,
+            117,
+            511,
+            512
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 119,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0025.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 225,
+          "prompt": "a person break a baseball bat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            152,
+            73,
+            455,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            424,
+            235,
+            511,
+            322
+          ],
+          "category_id": 5
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 25,
+    "width": 512,
+    "height": 512
+  }
+]

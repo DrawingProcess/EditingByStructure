@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0155.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 355,
+          "prompt": "a person inspect a handbag"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            158,
+            0,
+            509,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            358,
+            213,
+            511,
+            456
+          ],
+          "category_id": 37
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 155,
+    "width": 512,
+    "height": 512
+  }
+]

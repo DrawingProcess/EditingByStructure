@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0142.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 542,
+          "prompt": "a person inspect a tie"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            512,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            199,
+            111,
+            275,
+            511
+          ],
+          "category_id": 69
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 142,
+    "width": 512,
+    "height": 512
+  }
+]

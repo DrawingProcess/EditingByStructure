@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0132.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 332,
+          "prompt": "a person lift a fork"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            2,
+            2,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            9,
+            0,
+            54,
+            114
+          ],
+          "category_id": 33
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 132,
+    "width": 512,
+    "height": 512
+  }
+]

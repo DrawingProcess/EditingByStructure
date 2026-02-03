@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0103.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 303,
+          "prompt": "a person fill a cup"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            508,
+            132
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            153,
+            37,
+            357,
+            273
+          ],
+          "category_id": 27
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 103,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0101.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 101,
+          "prompt": "a person kiss a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            102,
+            203,
+            288,
+            507
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            465,
+            507
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 101,
+    "width": 512,
+    "height": 512
+  }
+]

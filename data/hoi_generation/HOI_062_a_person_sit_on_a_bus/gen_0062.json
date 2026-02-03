@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0062.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 62
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            78,
+            2,
+            337,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            0,
+            509,
+            254
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 62,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person sit on a bus"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0082.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 82,
+          "prompt": "a person pet a cat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            194,
+            0,
+            511,
+            311
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            111,
+            373,
+            496
+          ],
+          "category_id": 21
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 82,
+    "width": 512,
+    "height": 512
+  }
+]

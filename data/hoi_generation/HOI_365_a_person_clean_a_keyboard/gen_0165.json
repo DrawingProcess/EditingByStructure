@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0165.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 365,
+          "prompt": "a person clean a keyboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            24,
+            355,
+            209
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            1,
+            1,
+            510,
+            511
+          ],
+          "category_id": 40
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 165,
+    "width": 512,
+    "height": 512
+  }
+]

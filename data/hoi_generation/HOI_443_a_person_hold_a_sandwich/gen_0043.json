@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0043.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 443,
+          "prompt": "a person hold a sandwich"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            10,
+            0,
+            509,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            80,
+            253,
+            413
+          ],
+          "category_id": 55
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 43,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0131.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 531,
+          "prompt": "a person hug a teddy bear"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            230,
+            148,
+            512,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            132,
+            26,
+            480,
+            500
+          ],
+          "category_id": 67
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 131,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0058.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 458,
+          "prompt": "a person jump a skateboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            288,
+            6,
+            494,
+            231
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            306,
+            205,
+            448,
+            257
+          ],
+          "category_id": 59
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 58,
+    "width": 512,
+    "height": 512
+  }
+]

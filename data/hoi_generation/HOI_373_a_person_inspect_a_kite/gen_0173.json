@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0173.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 373,
+          "prompt": "a person inspect a kite"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            15,
+            230,
+            243,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            310,
+            0,
+            463,
+            66
+          ],
+          "category_id": 41
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 173,
+    "width": 512,
+    "height": 512
+  }
+]

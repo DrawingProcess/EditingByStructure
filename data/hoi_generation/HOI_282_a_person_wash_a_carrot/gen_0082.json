@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0082.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 282,
+          "prompt": "a person wash a carrot"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            460,
+            379
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            221,
+            1,
+            362,
+            300
+          ],
+          "category_id": 20
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 82,
+    "width": 512,
+    "height": 512
+  }
+]

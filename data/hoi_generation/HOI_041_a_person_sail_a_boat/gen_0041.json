@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0041.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 41,
+          "prompt": "a person sail a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            214,
+            356,
+            271,
+            437
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            157,
+            18,
+            441,
+            438
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 41,
+    "width": 512,
+    "height": 512
+  }
+]

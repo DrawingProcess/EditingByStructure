@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0086.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 486,
+          "prompt": "a person wash a spoon"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            1,
+            509,
+            512
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            64,
+            8,
+            432,
+            400
+          ],
+          "category_id": 62
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 86,
+    "width": 512,
+    "height": 512
+  }
+]

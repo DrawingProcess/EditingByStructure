@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0118.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 118,
+          "prompt": "a person hug a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            120,
+            26,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            231,
+            156,
+            511,
+            511
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 118,
+    "width": 512,
+    "height": 512
+  }
+]

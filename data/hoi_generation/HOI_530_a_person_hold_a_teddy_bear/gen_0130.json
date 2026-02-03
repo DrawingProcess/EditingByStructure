@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0130.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 530,
+          "prompt": "a person hold a teddy bear"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            11,
+            1,
+            512,
+            509
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            49,
+            77,
+            508,
+            511
+          ],
+          "category_id": 67
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 130,
+    "width": 512,
+    "height": 512
+  }
+]

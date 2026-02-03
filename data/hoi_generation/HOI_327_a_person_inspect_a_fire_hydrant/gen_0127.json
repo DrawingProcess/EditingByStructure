@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0127.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 327,
+          "prompt": "a person inspect a fire hydrant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            256,
+            33,
+            511,
+            439
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            25,
+            26,
+            278,
+            481
+          ],
+          "category_id": 32
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 127,
+    "width": 512,
+    "height": 512
+  }
+]

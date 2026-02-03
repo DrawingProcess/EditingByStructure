@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0077.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 277,
+          "prompt": "a person eat a carrot"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            36,
+            497,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            141,
+            294,
+            279,
+            335
+          ],
+          "category_id": 20
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 77,
+    "width": 512,
+    "height": 512
+  }
+]

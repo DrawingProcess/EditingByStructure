@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0116.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 116,
+          "prompt": "a person hold a dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            34,
+            302,
+            276,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            193,
+            204,
+            464,
+            511
+          ],
+          "category_id": 29
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 116,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0058.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 58,
+          "prompt": "a person exit a bus"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            216,
+            323,
+            378,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            2,
+            2,
+            510,
+            509
+          ],
+          "category_id": 17
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 58,
+    "width": 512,
+    "height": 512
+  }
+]

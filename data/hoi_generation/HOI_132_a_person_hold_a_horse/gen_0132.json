@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0132.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 132,
+          "prompt": "a person hold a horse"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            122,
+            147,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            32,
+            0,
+            298,
+            512
+          ],
+          "category_id": 38
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 132,
+    "width": 512,
+    "height": 512
+  }
+]

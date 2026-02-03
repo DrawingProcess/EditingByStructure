@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0081.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 81,
+          "prompt": "a person kiss a cat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            6,
+            1,
+            508,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            119,
+            122,
+            511,
+            511
+          ],
+          "category_id": 21
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 81,
+    "width": 512,
+    "height": 512
+  }
+]

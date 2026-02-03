@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0111.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 311,
+          "prompt": "a person pick up a donut"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            154,
+            0,
+            480,
+            103
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            269,
+            146,
+            368,
+            232
+          ],
+          "category_id": 30
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 111,
+    "width": 512,
+    "height": 512
+  }
+]

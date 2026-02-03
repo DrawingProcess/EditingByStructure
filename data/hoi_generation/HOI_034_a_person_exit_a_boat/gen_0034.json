@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0034.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 34,
+          "prompt": "a person exit a boat"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            333,
+            51,
+            445,
+            167
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            0,
+            428,
+            310
+          ],
+          "category_id": 12
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 34,
+    "width": 512,
+    "height": 512
+  }
+]

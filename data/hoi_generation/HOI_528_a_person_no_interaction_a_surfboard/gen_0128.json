@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0128.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 528,
+          "prompt": "a person no interaction a surfboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            162,
+            66,
+            300,
+            447
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            58,
+            132,
+            396,
+            301
+          ],
+          "category_id": 66
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 128,
+    "width": 512,
+    "height": 512
+  }
+]

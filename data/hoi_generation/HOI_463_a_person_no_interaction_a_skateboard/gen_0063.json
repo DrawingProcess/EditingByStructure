@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0063.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 463,
+          "prompt": "a person no interaction a skateboard"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            308,
+            54,
+            511,
+            357
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            397,
+            311,
+            511,
+            438
+          ],
+          "category_id": 59
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 63,
+    "width": 512,
+    "height": 512
+  }
+]

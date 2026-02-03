@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0104.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 104,
+          "prompt": "a person pet a cow"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            139,
+            458
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            84,
+            0,
+            511,
+            505
+          ],
+          "category_id": 26
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 104,
+    "width": 512,
+    "height": 512
+  }
+]

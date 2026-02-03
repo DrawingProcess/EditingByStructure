@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0161.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 361,
+          "prompt": "a person hold a hot dog"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            1,
+            0,
+            510,
+            471
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            73,
+            363,
+            311
+          ],
+          "category_id": 39
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 161,
+    "width": 512,
+    "height": 512
+  }
+]

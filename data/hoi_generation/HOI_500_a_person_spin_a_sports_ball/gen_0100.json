@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0100.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 500,
+          "prompt": "a person spin a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            42,
+            0,
+            317,
+            472
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            270,
+            117,
+            431,
+            284
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 100,
+    "width": 512,
+    "height": 512
+  }
+]

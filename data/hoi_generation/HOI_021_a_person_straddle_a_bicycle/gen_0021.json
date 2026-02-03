@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0021.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 21,
+          "prompt": "a person straddle a bicycle"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            6,
+            32,
+            262,
+            380
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            155,
+            466,
+            494
+          ],
+          "category_id": 10
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 21,
+    "width": 512,
+    "height": 512
+  }
+]

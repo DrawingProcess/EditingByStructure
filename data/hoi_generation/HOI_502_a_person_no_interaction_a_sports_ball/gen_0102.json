@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0102.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 502,
+          "prompt": "a person no interaction a sports ball"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            128,
+            78,
+            212,
+            392
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            167,
+            9,
+            211,
+            53
+          ],
+          "category_id": 63
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 102,
+    "width": 512,
+    "height": 512
+  }
+]

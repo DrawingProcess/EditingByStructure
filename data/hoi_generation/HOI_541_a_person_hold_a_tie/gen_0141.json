@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0141.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 541,
+          "prompt": "a person hold a tie"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            3,
+            0,
+            509,
+            509
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            409,
+            142,
+            481,
+            512
+          ],
+          "category_id": 69
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 141,
+    "width": 512,
+    "height": 512
+  }
+]

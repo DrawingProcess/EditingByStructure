@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0154.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 354,
+          "prompt": "a person hold a handbag"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            121,
+            47,
+            422,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            152,
+            193,
+            393,
+            510
+          ],
+          "category_id": 37
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 154,
+    "width": 512,
+    "height": 512
+  }
+]

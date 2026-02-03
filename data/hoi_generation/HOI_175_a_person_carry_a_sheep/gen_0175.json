@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0175.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 175,
+          "prompt": "a person carry a sheep"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            229,
+            104,
+            384,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            288,
+            89,
+            409
+          ],
+          "category_id": 57
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 175,
+    "width": 512,
+    "height": 512
+  }
+]

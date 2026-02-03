@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0176.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 376,
+          "prompt": "a person no interaction a kite"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            316,
+            411,
+            342,
+            504
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            68,
+            220,
+            266
+          ],
+          "category_id": 41
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 176,
+    "width": 512,
+    "height": 512
+  }
+]

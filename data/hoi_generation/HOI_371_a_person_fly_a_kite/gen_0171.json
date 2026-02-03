@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0171.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 371,
+          "prompt": "a person fly a kite"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            101,
+            36,
+            429,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            371,
+            0,
+            511,
+            328
+          ],
+          "category_id": 41
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 171,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0157.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 557,
+          "prompt": "a person wash a toilet"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            37,
+            53,
+            276,
+            500
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            199,
+            136,
+            428,
+            448
+          ],
+          "category_id": 71
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 157,
+    "width": 512,
+    "height": 512
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0023.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 223,
+          "prompt": "a person smell a banana"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            28,
+            39,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            32,
+            102,
+            207,
+            217
+          ],
+          "category_id": 4
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 23,
+    "width": 512,
+    "height": 512
+  }
+]

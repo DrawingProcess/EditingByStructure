@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0110.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 110,
+          "prompt": "a person sit at a dining table"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            212,
+            284,
+            373,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            102,
+            398,
+            433,
+            511
+          ],
+          "category_id": 28
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 110,
+    "width": 512,
+    "height": 512
+  }
+]

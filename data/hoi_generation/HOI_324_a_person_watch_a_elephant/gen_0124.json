@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0124.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 324,
+          "prompt": "a person watch a elephant"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            400,
+            146,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            0,
+            2,
+            446,
+            511
+          ],
+          "category_id": 31
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 124,
+    "width": 512,
+    "height": 512
+  }
+]

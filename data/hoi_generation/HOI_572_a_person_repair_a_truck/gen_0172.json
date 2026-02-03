@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0172.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 572,
+          "prompt": "a person repair a truck"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            316,
+            147,
+            511,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            70,
+            0,
+            510,
+            435
+          ],
+          "category_id": 75
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 172,
+    "width": 512,
+    "height": 512
+  }
+]

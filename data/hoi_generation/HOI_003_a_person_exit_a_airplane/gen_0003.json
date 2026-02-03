@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0003.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 3
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            350,
+            157,
+            492,
+            454
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            164,
+            163,
+            509,
+            326
+          ],
+          "category_id": 1
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 3,
+    "width": 512,
+    "height": 512,
+    "prompt": "a person exit a airplane"
+  }
+]

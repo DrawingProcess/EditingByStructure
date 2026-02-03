@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0087.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 287,
+          "prompt": "a person repair a cell phone"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            133,
+            6,
+            511,
+            510
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            375,
+            287,
+            511,
+            380
+          ],
+          "category_id": 22
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 87,
+    "width": 512,
+    "height": 512
+  }
+]
