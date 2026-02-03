@@ -1,0 +1,42 @@
+[
+  {
+    "file_name": "gen_0001.jpg",
+    "origin": {
+      "hoi_annotation": [
+        {
+          "subject_id": 0,
+          "object_id": 1,
+          "category_id": 201,
+          "prompt": "a person eat a apple"
+        }
+      ],
+      "annotations": [
+        {
+          "bbox": [
+            0,
+            0,
+            486,
+            511
+          ],
+          "category_id": 50
+        },
+        {
+          "bbox": [
+            131,
+            120,
+            265,
+            243
+          ],
+          "category_id": 2
+        }
+      ]
+    },
+    "edit": {
+      "hoi_annotation": [],
+      "annotations": []
+    },
+    "img_id": 1,
+    "width": 512,
+    "height": 512
+  }
+]
